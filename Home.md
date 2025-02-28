@@ -17,6 +17,9 @@ Onze doelgroep zijn mensen die graag naar een podcast willen luisteren, maar nie
 * wanneer ik een nieuwe podcast heb gevonden, wil ik het kunnen opslaan, zodat ik het later terug kan vinden.
 * wanneer ik een nieuwe podcast heb gevonden, wil ik het kunnen openen in Spotify, zodat ik het meteen kan luisteren.
 
+## Lo-Hi wireframes
+<img width="1156" alt="lohi-wireframes" src="https://github.com/user-attachments/assets/b714176f-26be-474f-8b9b-410bf1a3d6f6" />
+
 
 
 
