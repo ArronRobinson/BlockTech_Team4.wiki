@@ -11,6 +11,12 @@ We gaan een website maken waarbij je vanuit je hobby's en interesses podcast sug
 
 Onze doelgroep zijn mensen die graag naar een podcast willen luisteren, maar niet zo goed weten wat een leuke podcast is. We gaan dus mensen met podcasten matchen, dit doen we aan de hand van hun interesse en hobby's. 
 
+## job story's 
+* wanneer ik naar een podcast wil luisteren, wil ik podcast suggesties, zodat ik nieuwe podcasten kan ontdekken.
+* wanneer ik nieuwe podcasten zoek, wil ik kunnen zoeken via mijn interesse, zodat ik een podcast vind die ik leuk vind.
+* wanneer ik een nieuwe podcast heb gevonden, wil ik het kunnen opslaan, zodat ik het later terug kan vinden.
+* wanneer ik een nieuwe podcast heb gevonden, wil ik het kunnen openen in Spotify, zodat ik het meteen kan luisteren.
+
 
 
 
