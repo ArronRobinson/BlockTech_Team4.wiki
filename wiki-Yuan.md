@@ -58,10 +58,24 @@ Foto3
 
 ## Conceptualiseren & verbeelden
 
+Hier moeten we goed nadenken over wat we willen, kwa kleuren, vibe, gevoel, formen, etc. Hierbij gaan we dieper in de design keuzes om naar ons design toe te leiden. We hebben hier een paar dingen uitgewerkt om het zorgvuldig naar het eind resultaat te komen. Zo hebben we 3 ideeen uitgewerkt:
+
+Idee 1:
+Idee 2:
+Idee 3:
+
+Daarnaast hebben we ook job stories uitgewerkt. Dit zodat we goed kunnen inschatten hoe de gebruiker onze website gaat gebruiken. Hier komen schermschetsen bij kijken. vele schetsen maken om tot een goed eind product te komen.
+
+schets 1:
+schets 2:
+schets 3:
+
+En uit eindelijk een stleblad + logo ontwerpen.
+![Style guide](https://github.com/user-attachments/assets/a3ae8ee1-137d-44e5-b03e-49bf621ae746)
+We hebben gekozen voor deze vormen en kleuren, omdat orange toch een kleur is dat vertrouwen overbrengt. Gecombineerd met de ronde vormen geeft dit een subtiel en zacht uiterlijk, maar laat het je toch heel vertrouwd voelen! Deze twee grote ontwerpkeuzes complimenteren elkaar goed.
 
 
-
-Ik ben al een beetje begonnen met de code van de front end, en daarnaast heb ik een goede basis gelegd in figma. Zodat het team en ik weten waar we ongeveer naar toe kunnen werken.
+Daarnaast ben ik al een beetje begonnen met de code van de front end, en heb ik een goede basis gelegd in figma (mi-fi). Zodat het team en ik weten waar we ongeveer naar toe kunnen werken.
 
 ![image](https://github.com/user-attachments/assets/b52d8a49-6c82-4180-90fb-b7c837c2fd63)
 
