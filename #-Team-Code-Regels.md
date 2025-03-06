@@ -1,5 +1,3 @@
-# Team Code Regels
-
 Om consistentie en leesbaarheid in onze code te waarborgen, hanteren we de volgende afspraken:
 
 ## 1. Namen van functies en variabelen
