@@ -36,6 +36,29 @@ console.log(age);
 
 
 ## orienteren en begrijpen
+Bij het orienteren en begrijpen komen een paar dingen kijken, in dit geval zijn dat de gebruikersbelangen en de technische analyse. Voor onze gebruikersbelangen moeten we eerst kijken wie onze doelgroep is. In dit geval zijn dit mensen die houden om van podcast te luisteren. Daarbij sluiten we niemand buiten. Het maakt dus niet uit of je nieuw bent bij podcasts of al een tijdje luisterd naar podcast.
+
+*De gebruikers belangen:*
+We hebben een beetje research gedaan naar wat de behoeftes zijn van mensen die luisteren naar podcasts, zo zijn we tot de conclusie gekomen dat...
+1. ze willen nieuwe podcast kunnen vinden
+2. podcasts kunnen liken om ze snel terug te vinden
+3. kunnen filteren op soort intresses
+4. diepgaand op die intresses bouwen (gamen, en ook genre binnen games etc)
+5. sorteren op hoelang de podcast duurt
+6. eventueel ook een zoek functie
+7. koppelen met spotify
+
+
+*De technische analyse:*
+Uiteraard hebben we ook een technische analyse moeten doen, dit valt onder een evaluatie van technische toepassingen zoals verschillende opties, en goed kijken naar wat een optimale ui/ux voor de gebruiker brengt. Dit helpt ons goed bij het conceptuaaliseren & verbeelden omdat we diepgaand moesten kijken naar wat een handige user interface zou zijn, maar ook haalbaar om te coderen. Zo hebben we schetsen gemaakt van verschillende opties en zijn we als team grondig gaan kijken naar wat de beste optie was.
+
+Foto1
+Foto2
+Foto3
+
+## Conceptualiseren & verbeelden
+
+
 
 
 Ik ben al een beetje begonnen met de code van de front end, en daarnaast heb ik een goede basis gelegd in figma. Zodat het team en ik weten waar we ongeveer naar toe kunnen werken.
