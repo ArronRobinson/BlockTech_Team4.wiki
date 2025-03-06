@@ -75,7 +75,9 @@ En uit eindelijk een stleblad + logo ontwerpen.
 We hebben gekozen voor deze vormen en kleuren, omdat orange toch een kleur is dat vertrouwen overbrengt. Gecombineerd met de ronde vormen geeft dit een subtiel en zacht uiterlijk, maar laat het je toch heel vertrouwd voelen! Deze twee grote ontwerpkeuzes complimenteren elkaar goed.
 
 *Het logo:*
-Onze naam is “MatchCast”, In het  logo kun je een koptelefoon vinden. Dit illustreert het gedachte van het  luisteren naar een podcast. De kop- telefoon illustreert ook de vorm van  een microfoon. Met de “CHC” als details van de microfoon.
+Onze naam is “MatchCast”, In het  logo kun je een koptelefoon vinden. Dit illustreert het gedachte van het  luisteren naar een podcast. De kop- telefoon illustreert ook de vorm van  een microfoon. Met de “CHC” als details van de microfoon. Daar heb ik eerst een paar schetsen voor gemaakt om op ideeen te komen. Dit heeft geholpen om de vormen ook los te zien, dat helpt mij soms met het beter visualizeren van lossen vormen die ik samen kan stellen.
+![WhatsApp Image 2025-03-06 at 20 15 35](https://github.com/user-attachments/assets/da126c9d-3560-43d7-9320-aceb12a7e840)
+
 ![matchcast-logo-1-03](https://github.com/user-attachments/assets/f9e0248a-7ac1-431c-9587-bec79fe735a6)
 ![matchcast-logo-1-04](https://github.com/user-attachments/assets/3d249c1f-d020-44f8-89c9-9c8fa23f19c5)
 ![matchcast-logo-1-01](https://github.com/user-attachments/assets/a186e2fe-b2d2-4207-ac00-0f680ff627bc)
