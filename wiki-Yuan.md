@@ -5,3 +5,5 @@ De eerste 3 weken zijn we begonnen met het coderen en gewend raken met de code t
 Ik ben al een beetje begonnen met de code van de front end, en daarnaast heb ik een goede basis gelegd in figma. Zodat het team en ik weten waar we ongeveer naar toe kunnen werken.
 
 ![image](https://github.com/user-attachments/assets/b52d8a49-6c82-4180-90fb-b7c837c2fd63)
+
+
