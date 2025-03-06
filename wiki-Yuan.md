@@ -71,8 +71,15 @@ schets 2:
 schets 3:
 
 En uit eindelijk een stleblad + logo ontwerpen.
-![Style guide](https://github.com/user-attachments/assets/a3ae8ee1-137d-44e5-b03e-49bf621ae746)
+![Style guide](https://github.com/user-attachments/assets/461bc4e3-86f9-4362-8f77-d835ee15d1eb)
 We hebben gekozen voor deze vormen en kleuren, omdat orange toch een kleur is dat vertrouwen overbrengt. Gecombineerd met de ronde vormen geeft dit een subtiel en zacht uiterlijk, maar laat het je toch heel vertrouwd voelen! Deze twee grote ontwerpkeuzes complimenteren elkaar goed.
+
+*Het logo:*
+Onze naam is “MatchCast”, In het  logo kun je een koptelefoon vinden. Dit illustreert het gedachte van het  luisteren naar een podcast. De kop- telefoon illustreert ook de vorm van  een microfoon. Met de “CHC” als details van de microfoon.
+![matchcast-logo-1-03](https://github.com/user-attachments/assets/f9e0248a-7ac1-431c-9587-bec79fe735a6)
+![matchcast-logo-1-04](https://github.com/user-attachments/assets/3d249c1f-d020-44f8-89c9-9c8fa23f19c5)
+![matchcast-logo-1-01](https://github.com/user-attachments/assets/a186e2fe-b2d2-4207-ac00-0f680ff627bc)
+![matchcast-logo-1-02](https://github.com/user-attachments/assets/4f48b8f8-8eab-4c5b-a267-6fc397f6df27)
 
 
 Daarnaast ben ik al een beetje begonnen met de code van de front end, en heb ik een goede basis gelegd in figma (mi-fi). Zodat het team en ik weten waar we ongeveer naar toe kunnen werken.
