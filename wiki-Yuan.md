@@ -69,7 +69,7 @@ Daarnaast hebben we ook job stories uitgewerkt. Dit zodat we goed kunnen inschat
 ![WhatsApp Image 2025-03-06 at 21 04 48](https://github.com/user-attachments/assets/21f1f575-5e9a-4241-85cf-64a16fd9ca0b)
 ![WhatsApp Image 2025-03-06 at 21 04 31](https://github.com/user-attachments/assets/a42ff015-2e9b-408b-a120-1a7ff4c849da)
 
-En uit eindelijk een stleblad + logo ontwerpen.
+En uit eindelijk een styleblad + logo ontwerpen.
 ![Style guide](https://github.com/user-attachments/assets/461bc4e3-86f9-4362-8f77-d835ee15d1eb)
 We hebben gekozen voor deze vormen en kleuren, omdat orange toch een kleur is dat vertrouwen overbrengt. Gecombineerd met de ronde vormen geeft dit een subtiel en zacht uiterlijk, maar laat het je toch heel vertrouwd voelen! Deze twee grote ontwerpkeuzes complimenteren elkaar goed.
 
@@ -86,5 +86,10 @@ Onze naam is “MatchCast”, In het  logo kun je een koptelefoon vinden. Di
 Daarnaast ben ik al een beetje begonnen met de code van de front end, en heb ik een goede basis gelegd in figma (mi-fi). Zodat het team en ik weten waar we ongeveer naar toe kunnen werken.
 
 ![image](https://github.com/user-attachments/assets/b52d8a49-6c82-4180-90fb-b7c837c2fd63)
+
+
+Conceptualiseren & verbeelden conclusie:
+
+Na all dit gedaan te hebben heb ik een conclusie kunnen trekken dat het verstandig is om te blijven schetsen. Soms heb ik de neiging om direct te gaan ontwerpen, maar dit limiteert mij om meer dingen uit te proberen. Het schetsen haalt mij daar uit en forceert me verder te denken. Ik ga dus zeker weer vaker eerst schetsen voordat ik ga ontwerpen. Zo heb ik dit prachtige logo kunnen ontwerpen! Het helpt ook zeker bij het uit vogelen wat voor schermen er nog handig kunnen zijn, zo vind heb ik toch nog een paar handige functies kunnen toevoegen.
 
 
