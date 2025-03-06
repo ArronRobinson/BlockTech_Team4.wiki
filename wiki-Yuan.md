@@ -66,9 +66,8 @@ Idee 3:
 
 Daarnaast hebben we ook job stories uitgewerkt. Dit zodat we goed kunnen inschatten hoe de gebruiker onze website gaat gebruiken. Hier komen schermschetsen bij kijken. vele schetsen maken om tot een goed eind product te komen.
 
-schets 1:
-schets 2:
-schets 3:
+![WhatsApp Image 2025-03-06 at 21 04 48](https://github.com/user-attachments/assets/21f1f575-5e9a-4241-85cf-64a16fd9ca0b)
+![WhatsApp Image 2025-03-06 at 21 04 31](https://github.com/user-attachments/assets/a42ff015-2e9b-408b-a120-1a7ff4c849da)
 
 En uit eindelijk een stleblad + logo ontwerpen.
 ![Style guide](https://github.com/user-attachments/assets/461bc4e3-86f9-4362-8f77-d835ee15d1eb)
