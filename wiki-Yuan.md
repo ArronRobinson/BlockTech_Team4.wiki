@@ -93,3 +93,6 @@ Conceptualiseren & verbeelden conclusie:
 Na all dit gedaan te hebben heb ik een conclusie kunnen trekken dat het verstandig is om te blijven schetsen. Soms heb ik de neiging om direct te gaan ontwerpen, maar dit limiteert mij om meer dingen uit te proberen. Het schetsen haalt mij daar uit en forceert me verder te denken. Ik ga dus zeker weer vaker eerst schetsen voordat ik ga ontwerpen. Zo heb ik dit prachtige logo kunnen ontwerpen! Het helpt ook zeker bij het uit vogelen wat voor schermen er nog handig kunnen zijn, zo vind heb ik toch nog een paar handige functies kunnen toevoegen.
 
 
+## prototypen
+
+*Prototypeontwikkeing:*
