@@ -95,4 +95,28 @@ Na all dit gedaan te hebben heb ik een conclusie kunnen trekken dat het verstand
 
 ## prototypen
 
-*Prototypeontwikkeing:*
+*Prototypeontwikkeing:*  Bij het protoypen hebben we veel aan het coderen gewerkt. Aaron en Peter aan de Back-End Wieke en ik (Yu'an) aan de front-end.
+Na al het schetsen en het lo-fi ontwerp in figma, hebben we een goede basis kunnen leggen in het prototype coderen.
+![image](https://github.com/user-attachments/assets/465eedd0-8e9e-4d19-b2a3-40139868cb96)
+Vele mappen en bestanden die ons naar een mooi product lijdt. Het vormgeven staat de basis van vast, en nu de back-end goed werkt kunnen we de front-end beter ontwikkelen aan de hand van de back-end. Zo hebben we de quizz pagina die nog vorm gegeven moet worden, samen met de incoontjes ons eigen maken (dat doe ik), en de backend linken met de favorite pagins. Hierna volgen alle puntjes op de i.
+![image](https://github.com/user-attachments/assets/3b14b7ab-9661-4a16-90b4-d17db989631e)
+![image](https://github.com/user-attachments/assets/b921fe8a-c889-4a55-819a-389ccb064654)
+![image](https://github.com/user-attachments/assets/bac25ccc-344f-42fa-80f5-eca5ce4885ec)
+
+ 
+## Evalueren
+
+## Samen ontwerpen
+*Samen ontwerpen* is lastiger dan ik had gedacht, vooral met het coderen. Zo zijn er veel dingen om rekening mee te houden om efficient te werk te gaan. Coderen met ze 4e kan lastiger zijn dan verwacht, zo heb je soms collisions die je moet oplossen, iedereen op eigen branches werken, correct commiten, pushen, pullen etc. Al lukt het wel, het samen ontwerpen. Het hielp enorm dat we al een basis hadden staan van ons ontwerp zodat we goed tewerk konden en dat we wisten wat we moesten doen.
+
+## Georiganiseerd ontwerpen
+*Georiganiseerd ontwerpen* gaat makkelijker dan we dachten. Zoals op de vorige screenshot gezien kon worden (het mappenstructuur), werken we met goede mappen, en goede benamingen zodat alles duidelijk is voor elkaar. Ook houden we ons aan de regels die we hebben opgesteld zodat daar ook geen verwarring in komt. De lessen helpen hier goed bij. 2 keer in de week samen zijn om ons werk weer samen te voegen en de problemen op te lossen zodat we weer op ons gemak verder kunnen werken. Daarnaast hebben we ook een whats-app groep om elkaar op de hoogte te houden.
+![image](https://github.com/user-attachments/assets/7e35b442-aba5-42a7-aa95-fc4d7fcd07c0)
+![image](https://github.com/user-attachments/assets/3a5bd236-e63b-4f39-8654-94d681319c54)
+
+## Professioneel ontwerpen
+*Professioneel ontwerpen*
+
+
+## Vakkundig ontwerpen
+*Vakkundig ontwerpen*
