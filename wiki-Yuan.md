@@ -103,16 +103,24 @@ Vele mappen en bestanden die ons naar een mooi product lijdt. Het vormgeven staa
 ![image](https://github.com/user-attachments/assets/b921fe8a-c889-4a55-819a-389ccb064654)
 ![image](https://github.com/user-attachments/assets/bac25ccc-344f-42fa-80f5-eca5ce4885ec)
 
- 
+Hoe ben ik hier in gegroeid? / conclusie:
+Ik ben erg aan de slag gegaan met het filteren en sorteren, dit wou ik erg graag kunnen laten werken. Hier heb ik veel research naar gedaan en mijn best te doen om hier in te groeien. Samen met ChatGPT en ListJS heb ik veel informatie up kunnen doen. Echter is dit niet iets dat ik moet onderschatten.
+
 ## Evalueren
 
 ## Samen ontwerpen
 *Samen ontwerpen* is lastiger dan ik had gedacht, vooral met het coderen. Zo zijn er veel dingen om rekening mee te houden om efficient te werk te gaan. Coderen met ze 4e kan lastiger zijn dan verwacht, zo heb je soms collisions die je moet oplossen, iedereen op eigen branches werken, correct commiten, pushen, pullen etc. Al lukt het wel, het samen ontwerpen. Het hielp enorm dat we al een basis hadden staan van ons ontwerp zodat we goed tewerk konden en dat we wisten wat we moesten doen.
 
+Hoe ben ik hier in gegroeid en wat het ik geleerd?
+Ik heb geleerd dat het essencieel is om een goede mappenstructuur te behouden. Vooral bij het samen werken. Dit is Handig zodat het team en ik altijd op 1 lijn blijven. Daarnaast heb ik ook geleerd om te blijven medendelen wat mijn status is op github zodat er geen errors komen, en mijn team weet waar we staan.
+
 ## Georiganiseerd ontwerpen
 *Georiganiseerd ontwerpen* gaat makkelijker dan we dachten. Zoals op de vorige screenshot gezien kon worden (het mappenstructuur), werken we met goede mappen, en goede benamingen zodat alles duidelijk is voor elkaar. Ook houden we ons aan de regels die we hebben opgesteld zodat daar ook geen verwarring in komt. De lessen helpen hier goed bij. 2 keer in de week samen zijn om ons werk weer samen te voegen en de problemen op te lossen zodat we weer op ons gemak verder kunnen werken. Daarnaast hebben we ook een whats-app groep om elkaar op de hoogte te houden.
 ![image](https://github.com/user-attachments/assets/7e35b442-aba5-42a7-aa95-fc4d7fcd07c0)
 ![image](https://github.com/user-attachments/assets/3a5bd236-e63b-4f39-8654-94d681319c54)
+
+Wat heb ik geleerd en waar ben ik in gegroeid?
+De dingen die ik heb geleerd en moet bijhouden bij samen ontwerpen komen hier overeen. Het mappenstructuur is essencieel om goed bij te houden. Ook is de status belangrijk die de team en ik hebben. Zo zijn we soms op errors gekomen die makkelijk op te lossen waren omdat we gewoon vergeten zijn een NPM install uit te voeren. Maar omdat we goed georganiseerd werken was dit makkelijk te doen.
 
 ## Professioneel ontwerpen
 *Professioneel ontwerpen*
