@@ -94,7 +94,13 @@ Voor de logo hebben we een paar schetsen gemaakt, ook hebben we een paar schetse
 ### Onderzoek naar doelgroep
 Onze doelgroep zijn mensen die graag naar een podcast willen luisteren, maar niet zo goed weten wat een leuke podcast is. We gaan dus mensen met podcasten matchen, dit doen we aan de hand van hun interesse en hobby's. 
 
+## Github strategie
+Onze github strategie was om allemaal een eigen brach te hebben op naam, en niet op functie. Dit omdat de taken toch redelijk verdeeld waren over de back-end en front-end.
 
+## Prototying evalueren
+Om onze prototyen te evaluren hebben we peer feedback gevraagd en ontvangen, zowel binnen het team als buiten het team. Zo hebben we grondig gekenen naar wat handig is voor de gebruiker, en de flow daarvan, Hoeveel stappen nodig is en handig zijn voor de quizz, het huisstylen en de uiterlijk etc.
+
+## Database ontwerp
 
 
 
