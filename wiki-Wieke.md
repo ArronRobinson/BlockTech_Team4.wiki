@@ -7,7 +7,7 @@ Ik heb onderzocht wat de verschillende producteisen zijn. Zo wille we dat je met
 
 
 ## Verbeelden en conceptualiseren 
-Een andere belang voor de eindgebruiker is dat de test niet te lang zou duren maar dat we toch genoeg informatie kunnen krijgen waardoor we een goede podcast suggestie kunnen krijgen. Zo hebben we bedacht om de test per onderdeel te laten zien en niet alles in 1 keer. Zo hebben we eerst de vraag om algemeen je interesses aan te geven, en daarna dieper op de interesses in te gaan. En misschien komt er ook nog een vraag over te duur van de podcast, maar dat moeten we nog even kijken of dat technisch te bereiken is. 
+Een andere belang voor de eindgebruiker is dat de test niet te lang zou duren maar dat we toch genoeg informatie kunnen krijgen waardoor we een goede podcast suggestie kunnen krijgen. Zo hebben we bedacht om de test per onderdeel te laten zien en niet alles in 1 keer. Zo hebben we eerst de vraag om algemeen je interesses aan te geven, en daarna dieper op de interesses in te gaan. En de laatste vraag is "Welke sfeer moet de podcast hebben?". Ik heb vooral gewerkt aan deze survey.
 
 
 ##  Prototypen en uitwerken
