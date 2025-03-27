@@ -51,54 +51,106 @@ Deze code regels helpen ons samen op 1 pagina blijven waar we gemakkelijker onze
 ## taak verdeling
 Na dat we alles hadden besproken, en het grote plaatje aanwezig was van ons idee, hebben we een taak verdeling gemaakt. Arron en Peter gingen aan de back-end, Wieke en Yu'an Gingen aan de front-end. Elke maandag maakte we een taak verdeling, dat zag er ongeveer zo uit. We zitten in een groep en we benoemen alles dat er gedaan moet worden. Vervolgens noemen we het op en steekt een persoon zijn hand op die die taak interresant zou vinden om te doen. Zo zag een **lijst er uit:**
 Wat er nog gedaan moet worden:
--Achtergronden moet aangepast worden (naar die transparate versie)
--Loading screen moet gekoppeld worden zodat het echt wordt laten zien wanner iets laad
--Navigatie moeten allemaal een route krijgen
--log out knop moet werken
--logo in navigatie
--swipen bij recomandaties
+* Achtergronden moet aangepast worden (naar die transparate versie)
+* Loading screen moet gekoppeld worden zodat het echt wordt laten zien wanner iets laad
+* Navigatie moeten allemaal een route krijgen
+* log out knop moet werken
+* logo in navigatie
+* swipen bij recomandaties
 
 ## Conseptualizering
 
 ### Gebruikers belangen
-* nieuwe podcasten ontdekken
-* uit intressen podcasten recommandaties krijgen
-* podcast kunnen open met Spotify
-* podcasten kunnen opslaan
+Ons platform helpt gebruikers bij het ontdekken van nieuwe podcasts die perfect aansluiten bij hun interesses. We zorgen ervoor dat luisteren naar podcasts moeiteloos en gepersonaliseerd wordt.
+
+* Nieuwe podcasts ontdekken – Gebruikers krijgen toegang tot een breed scala aan podcasts, van populaire shows tot verborgen pareltjes die aansluiten bij hun voorkeuren.
+
+* Aanbevelingen op basis van interesses – Door een slimme matchingtechnologie krijgen gebruikers gepersonaliseerde suggesties, zodat ze altijd content vinden die hen aanspreekt.
+
+* Direct luisteren via Spotify – Met één klik kunnen podcasts eenvoudig worden geopend en afgespeeld via Spotify, zonder gedoe.
+
+* Podcasts opslaan en beheren – Gebruikers kunnen hun favoriete podcasts opslaan, zodat ze deze later gemakkelijk kunnen terugvinden en beluisteren.
+
+Zo maken we het ontdekken van de perfecte podcast leuker, sneller en persoonlijker!
 
 ### Flowchart
 
 
 ### Wireframe
-Voor onze wireframe hebben de front-enders een snelle idee op figma gezet, waar de backenders dan feedback op konden geven. Wat ze ervan vinden, hoe ze denken dat het gaat werken bij de back-end en of het te doen is. Peerfeedback ontvangen kwa user flow, user experience, en user interface. Wat kan er beter?
+Voor onze wireframe hebben de front-end developers snel een eerste opzet in Figma gemaakt. Dit gaf de back-end developers de mogelijkheid om feedback te geven op het ontwerp en de technische haalbaarheid. Ze konden aangeven hoe zij verwachten dat de integratie met de back-end zal verlopen, welke uitdagingen er mogelijk zijn en of bepaalde onderdelen efficiënter kunnen worden opgebouwd.
+
+Daarnaast hebben we peerfeedback ontvangen op verschillende aspecten, zoals:
+
+User Flow – Is de navigatie logisch en intuïtief voor de gebruiker? Zijn er verbeteringen mogelijk in de manier waarop gebruikers door de applicatie bewegen?
+
+User Experience (UX) – Voelt de interface prettig en gebruiksvriendelijk aan? Zijn er obstakels die de gebruikerservaring kunnen verstoren?
+
+User Interface (UI) – Ziet het ontwerp er visueel aantrekkelijk en consistent uit? Zijn er elementen die verbeterd kunnen worden om de interface helderder of efficiënter te maken?
+
+Door deze feedback te verzamelen, kunnen we het ontwerp verder optimaliseren en zorgen voor een soepele samenwerking tussen front-end en back-end!
 <img width="1156" alt="lofi-wireframes" src="https://github.com/user-attachments/assets/b714176f-26be-474f-8b9b-410bf1a3d6f6" />
 ![image](https://github.com/user-attachments/assets/2754103c-1b74-4fe9-8b76-5e3308d7b8a3)
 
 
 ### Stylegids
-In onze stylegids zie je goede informatie die van belang is om te gebruiken, zoals fonts, font grootte, kleur gebruik, illustratie style, design informatie en logo types. Dit is allemaal handig als mensen geintereseerd zijn in onze style, een huisstyle analyse kunnen doen.
+Onze stylegids bevat essentiële informatie die belangrijk is voor een consistente en herkenbare visuele identiteit. Hierin vind je richtlijnen over:
+
+* Typografie – De gebruikte fonts, hun grootte en stijl om een samenhangende uitstraling te waarborgen.
+
+* Kleurgebruik – De primaire, secundaire en accentkleuren die bijdragen aan een sterke merkbeleving.
+
+* Illustratiestijl – De visuele stijl van illustraties om een uniforme look & feel te behouden.
+
+* Designrichtlijnen – Belangrijke ontwerpelementen en lay-outprincipes voor een consistente gebruikerservaring.
+
+* Logo-varianten – De verschillende versies van ons logo en hoe deze correct toegepast moeten worden.
+
+Deze stylegids is handig voor iedereen die geïnteresseerd is in onze visuele stijl of een huisstijlanalyse wil uitvoeren. Het zorgt ervoor dat ons merk op alle platforms en uitingen herkenbaar en professioneel blijft!
 ![image](https://github.com/user-attachments/assets/c0008dc1-fe25-4bfa-b51e-9f1ea2bb0f96)
 
 
 ### Schetsen
-Voor de logo hebben we een paar schetsen gemaakt, ook hebben we een paar schetsen gemaakt voordat we zijn begonnen aan de wireframes, dit hebben we gedaan zodat we een goede basis hebben en een richtlijn om naar toe te werken tijdens het maken van de wireframe en tijdens het coderen. DIt helpt met niet zomaar doelloos in figma een design te maken.
+Voor het logo hebben we eerst een aantal schetsen gemaakt om verschillende concepten te verkennen. Daarnaast hebben we ook schetsen gemaakt voordat we begonnen met de wireframes. Dit hielp ons om een duidelijke basis en richtlijn te hebben tijdens zowel het ontwerpen van de wireframes als tijdens het coderen.
+
+Door vooraf schetsen te maken, voorkomen we dat we zonder richting in Figma gaan ontwerpen. Dit proces helpt ons om gestructureerd en doelgericht te werken, zodat het eindresultaat beter aansluit bij onze visie en gebruiksvriendelijkheid.
 ![WhatsApp Image 2025-03-26 at 09 35 03](https://github.com/user-attachments/assets/39c4215c-4c87-4d65-a688-f0ee3f3977e3)
 
 
 ### Jobstories
-* wanneer ik naar een podcast wil luisteren, wil ik podcast suggesties, zodat ik nieuwe podcasten kan ontdekken.
-* wanneer ik nieuwe podcasten zoek, wil ik kunnen zoeken via mijn interesse, zodat ik een podcast vind die ik leuk vind.
-* wanneer ik een nieuwe podcast heb gevonden, wil ik het kunnen opslaan, zodat ik het later terug kan vinden.
-* wanneer ik een nieuwe podcast heb gevonden, wil ik het kunnen openen in Spotify, zodat ik het meteen kan luisteren.
+* Wanneer ik naar een podcast wil luisteren, wil ik gepersonaliseerde suggesties ontvangen, zodat ik eenvoudig nieuwe en interessante podcasts kan ontdekken.
+
+* Wanneer ik op zoek ben naar nieuwe podcasts, wil ik kunnen filteren en zoeken op basis van mijn interesses, zodat ik snel een podcast vind die bij mij past.
+
+* Wanneer ik een interessante podcast heb gevonden, wil ik deze kunnen opslaan in mijn favorieten, zodat ik hem later gemakkelijk terug kan vinden.
+
+* Wanneer ik een nieuwe podcast heb gevonden, wil ik deze direct kunnen openen in Spotify, zodat ik zonder gedoe meteen kan luisteren.
+
+Deze functies maken het ontdekken, opslaan en luisteren van podcasts eenvoudig en gebruiksvriendelijk!
 
 ### Onderzoek naar doelgroep
-Onze doelgroep zijn mensen die graag naar een podcast willen luisteren, maar niet zo goed weten wat een leuke podcast is. We gaan dus mensen met podcasten matchen, dit doen we aan de hand van hun interesse en hobby's. 
+Onze doelgroep bestaat uit mensen die graag naar podcasts willen luisteren, maar niet precies weten welke podcasts bij hen passen. Ze zijn op zoek naar aanbevelingen die aansluiten bij hun interesses en hobby’s, zodat ze moeiteloos nieuwe content kunnen ontdekken.
+
+Om deze gebruikers te helpen, matchen we hen met relevante podcasts op basis van hun voorkeuren. Door een gepersonaliseerde aanbevelingstool zorgen we ervoor dat elke gebruiker een podcast vindt die echt bij hem of haar past. Dit maakt het ontdekken van nieuwe podcasts leuker, gemakkelijker en afgestemd op ieders unieke smaak!
+
+Onze doelgroep zijn dus mensen die naar podcasts willen luisteren maar niet weten waar ze moeten beginnen, of al zo veel podcast hebben geluisterd en niet meer weten wat ze moeten. Onze site helpt mensen meer podcasts te ontdekken.
 
 ## Github strategie
-Onze github strategie was om allemaal een eigen brach te hebben op naam, en niet op functie. Dit omdat de taken toch redelijk verdeeld waren over de back-end en front-end.
+Onze GitHub-strategie bestond uit het werken met individuele branches per persoon, in plaats van branches op basis van functie. Dit hebben we gedaan omdat de taken al duidelijk waren verdeeld tussen de back-end en front-end teams.
+
+Door iedereen een eigen branch te geven, konden we efficiënter werken zonder elkaar in de weg te zitten. Dit zorgde voor meer overzicht, minder conflicten bij het mergen en een gestroomlijnde workflow. Uiteindelijk werd alles samengevoegd in de main branch na grondige code reviews en testen.
 
 ## Prototying evalueren
-Om onze prototyen te evaluren hebben we peer feedback gevraagd en ontvangen, zowel binnen het team als buiten het team. Zo hebben we grondig gekenen naar wat handig is voor de gebruiker, en de flow daarvan, Hoeveel stappen nodig is en handig zijn voor de quizz, het huisstylen en de uiterlijk etc.
+Om onze prototypes te verbeteren, hebben we peerfeedback gevraagd en ontvangen, zowel binnen als buiten ons team. Dit hielp ons om kritisch te kijken naar de gebruiksvriendelijkheid en functionaliteit van onze applicatie.
+
+We hebben grondig geanalyseerd wat handig is voor de gebruiker en hoe de flow van de applicatie verbeterd kan worden. Hierbij hebben we specifiek gekeken naar:
+
+* De gebruikerservaring – Hoe intuïtief en efficiënt is de navigatie?
+
+* Het aantal stappen in de quiz – Zijn er te veel of te weinig stappen, en wat is de meest gebruiksvriendelijke opzet?
+
+* De huisstijl en vormgeving – Sluit het design aan bij onze branding en zorgt het voor een prettige visuele ervaring?
+
+Dankzij deze feedback konden we gerichte aanpassingen maken en ons prototype verder optimaliseren! 
 
 ## Database ontwerp
 
