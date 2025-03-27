@@ -11,5 +11,3 @@ Een andere belang voor de eindgebruiker is dat de test niet te lang zou duren ma
 
 
 ##  Prototypen en uitwerken
-We zijn nu bezig met het maken van de website, het probleem van de test duur (hier doven) heb ik het opgelost door het met display: none; uit te zetten tot dat er op de volgende knop wordt gedrukt, dan wisselt het en wordt de display: none; display: grid;.
-Dit is waar we nu zijn in ons proces.
