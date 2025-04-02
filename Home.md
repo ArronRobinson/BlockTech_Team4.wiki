@@ -74,7 +74,38 @@ Ons platform helpt gebruikers bij het ontdekken van nieuwe podcasts die perfect 
 Zo maken we het ontdekken van de perfecte podcast leuker, sneller en persoonlijker!
 
 ### Flowchart
+![image](https://github.com/user-attachments/assets/88cdd796-e80d-4c0e-8144-fcaa0d766568)
+Deze flowchart geeft een overzicht van de gebruikersstroom binnen Podcast Match, een platform dat gebruikers helpt de perfecte podcast te vinden op basis van hun interesses. Hieronder volgt een gedetailleerde beschrijving van de verschillende fasen en functionaliteiten.
 
+De gebruiker komt binnen op de landing page, waar de keuze wordt geboden om in te loggen of een nieuw account aan te maken. Dit is het startpunt van de applicatie.
+
+**Login:** Gebruikers die al een account hebben, kunnen inloggen om toegang te krijgen tot hun gepersonaliseerde aanbevelingen.
+
+**Register:** Nieuwe gebruikers kunnen een account aanmaken om gebruik te maken van de matching-functionaliteit.
+
+Na het inloggen krijgt de gebruiker toegang tot de kernfunctionaliteiten van de applicatie. Dit zijn:
+
+**Survey (Quiz):** Een vragenlijst die de interesses van de gebruiker in kaart brengt en de matching-algoritmes activeert.
+
+**Favorieten:** Een overzicht van podcasts die de gebruiker als favoriet heeft gemarkeerd.
+
+**Aanbevelingen:** Op basis van de quizresultaten en gebruikersvoorkeuren worden gepersonaliseerde podcast-aanbevelingen getoond.
+
+
+
+De gebruiker heeft binnen het account-menu toegang tot verschillende instellingen en opties om de ervaring te personaliseren:
+
+**Wachtwoord veranderen:** Gebruikers kunnen hun wachtwoord wijzigen voor extra veiligheid.
+
+**Mijn favorieten:** Hier kunnen gebruikers hun opgeslagen podcasts bekijken en beheren.
+
+**Doe de quiz opnieuw:** Indien de gebruiker andere podcasts wil ontdekken, kan de quiz opnieuw worden uitgevoerd.
+
+**Log uit:** De gebruiker kan op elk moment uitloggen en terugkeren naar de landing page.
+
+
+
+De applicatie leidt gebruikers van een eenvoudige startpagina naar een gepersonaliseerde omgeving waarin ze gemakkelijk podcasts kunnen ontdekken en beheren. De combinatie van een survey, favorieten en aanbevelingen zorgt ervoor dat de gebruiker continu relevante content ontvangt en de applicatie op een natuurlijke manier kan verkennen.
 
 ### Wireframe
 Voor onze wireframe hebben de front-end developers snel een eerste opzet in Figma gemaakt. Dit gaf de back-end developers de mogelijkheid om feedback te geven op het ontwerp en de technische haalbaarheid. Ze konden aangeven hoe zij verwachten dat de integratie met de back-end zal verlopen, welke uitdagingen er mogelijk zijn en of bepaalde onderdelen efficiënter kunnen worden opgebouwd.
