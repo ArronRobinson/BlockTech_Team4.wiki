@@ -124,7 +124,28 @@ De dingen die ik heb geleerd en moet bijhouden bij samen ontwerpen komen hier ov
 
 ## Professioneel ontwerpen
 *Professioneel ontwerpen*
+De competentie _Professioneel ontwerpen_ heb ik gericht op een gestructureerde, doelgerichte en gebruiksvriendelijke aanpak binnen het ontwerpproces. Dit komt binnen Podcast Match tot uiting in de volgende aspecten:
 
+**Gebruiksvriendelijke structuur:** De flowchart toont een logische opbouw, waarbij gebruikers worden begeleid van de landing page naar gepersonaliseerde podcast-aanbevelingen.
+
+**Consistente interactiepatronen:** Gebruikers krijgen op elk moment toegang tot herkenbare functies zoals favorieten beheren, een quiz invullen en hun accountinstellingen wijzigen, wat zorgt voor een soepele en voorspelbare ervaring.
+
+**Duidelijke navigatie:** De verschillende secties van de website zijn helder gestructureerd, waardoor gebruikers gemakkelijk tussen onderdelen kunnen schakelen zonder verwarring.
+
+**Toegankelijkheid en gebruiksgemak:** Door de quizresultaten direct te koppelen aan de aanbevelingen, wordt een efficiënte en waardevolle ervaring gecreëerd voor de gebruiker.
+
+De conclusie die ik heb kunnen trekken is vooral dat het belangrijk is om een goede en professionele werkhouding te houden tijdens het ontwerpprocess. Dit helpt bij een helder beeld krijgen en dieper na te denken over wat de gebruikers nodig hebben voor een eenvoudig en goede gebruikerservaring. 
 
 ## Vakkundig ontwerpen
 *Vakkundig ontwerpen*
+
+Vakkundig ontwerpen betekent dat het product niet alleen professioneel oogt, maar ook technisch goed in elkaar zit en voldoet aan de behoeften van de gebruiker. Binnen Podcast Match hebben we de volgende principes toegepast:
+
+**Gericht op de doelgroep:** Het ontwerp is afgestemd op gebruikers die podcasts willen ontdekken, waardoor functionaliteiten zoals een interesse-gebaseerde quiz en een favorietenlijst direct bijdragen aan de gebruikersbehoeften.
+
+**Efficiënte workflows:** De flowchart laat zien dat het proces gestroomlijnd is, van het inloggen tot het ontvangen van persoonlijke aanbevelingen.
+
+**Technische haalbaarheid:** Het ontwerp houdt rekening met standaarden in webontwikkeling, zoals beveiligde loginprocessen, data-opslag voor favorieten en een herhaalbare quizfunctionaliteit.
+
+De conclusie die ik hier uit heb kunnen trekken is dat het ook heel belangrijk is om goede coden te schrijven, hier valt veiligheid, duurzaamheid en betrouwbaarheid onder. Code dat niet goed is geschreven kan ook shaden tegenover de gebruiker hebben. Door dit project heb ik ook echt erg geleerd hoe belangijk het is om goede en veilige coden te schijven.
+
