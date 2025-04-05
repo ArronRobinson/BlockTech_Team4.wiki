@@ -185,7 +185,40 @@ Dankzij deze feedback konden we gerichte aanpassingen maken en ons prototype ver
 
 ## Database ontwerp
 
+Onze database is eigenlijk vrij simpel. We hebben ervoor gekozen om één schema aan te maken voor de gebruikers (`users`). Dit schema ziet er als volgt uit:
 
+```js
+const userSchema = new mongoose.Schema({
+  username: String,
+  email: String,
+  password: String,
+  favoritePodcasts: [
+    {
+      title: String,
+      description: String,
+      tags: [String],
+      spotify_url: String,
+      image: String,
+    },
+  ],
+});
+```
+
+Dit schema zorgt ervoor dat gebruikers een account kunnen aanmaken en dat deze wordt opgeslagen in de database met de volgende gegevens:
+
+- **Username**
+- **Email**
+- **Password**
+
+Wanneer een gebruiker een podcast vindt en deze opslaat als favoriet, wordt dit toegevoegd aan het `favoritePodcasts`-veld binnen het `User`-model. Elke favoriete podcast bevat de volgende attributen:
+
+- **Title**
+- **Description**
+- **Tags** (categorieën)
+- **Spotify URL** (de link naar de podcast)
+- **Image** (coverfoto van de podcast)
+
+Met dit model kunnen we alle benodigde informatie ophalen uit de database.
 
 
 
