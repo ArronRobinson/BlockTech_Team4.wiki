@@ -32,5 +32,11 @@ We hebben elkaar als team erg goed geholpen met elkaars vragen. We gingen samen 
 
 Het was even wenen om samen aan 1 website te coderen maar wel een leuke nieuwe ervaring. Doordat we aan 1 website werkte maar wel andere dingen deden was ik soms wel de structuur kwijt. Maar dit hebben we opgelost door aan het einde van de lessen een takeverdeling te maken. Zo wisten we allemaal wat moet moesten doen. Dit zorgde ervoor dat wel allemaal wat deden en we elkaar makkelijk konden helpen omdat we wisten wat die genen aan het doen was. Ook zorgde dit ervoor dat we niet met meerdere mensen aan hetzelfde gingen werken en dus minder conflicten kregen. 
 
+## Georganiseerd ontwerpen
+
+### Projectplanning
+We hebben als team elke maandag en donderdag een taakverdeling gemaakt. Dit hebben we gedaan door te kijken wat er allemaal nog gedaan moet worden en wat het meeste prioritijd had. Daarna hebben we het onderling verdeeld met wie wat ging doen. 
+
+
 
 
