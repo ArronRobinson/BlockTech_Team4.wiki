@@ -68,6 +68,44 @@ Nog een uitdaging was het navigeren tussen resultaten pagina en de favoriete pag
 
 ## Evalueren
 
+#### Gebruikers belangen
+
+Om te beginnen is het belangrijk om te kijken of de absolute kernvoorwaarde van de applicatie zijn geïmplementeerd. Dit zijn: 
+1. Nieuwe podcasts ontdekken – Gebruikers krijgen toegang tot een breed scala aan podcasts, van populaire shows tot verborgen pareltjes die aansluiten bij hun voorkeuren.
+
+2. Aanbevelingen op basis van interesses – Door een slimme matchingtechnologie krijgen gebruikers gepersonaliseerde suggesties, zodat ze altijd content vinden die hen aanspreekt.
+
+3. Direct luisteren via Spotify – Met één klik kunnen podcasts eenvoudig worden geopend en afgespeeld via Spotify, zonder gedoe.
+
+4. Podcasts opslaan en beheren – Gebruikers kunnen hun favoriete podcasts opslaan, zodat ze deze later gemakkelijk kunnen terugvinden en beluisteren.
+
+
+Vrijwel alle kernvoorwaarde zijn terug te vinden in het eindproduct, echter ontbreekt er 1 klein detail, namelijk: Dat de gebruiker wel zijn / haar favoriete podcast kan terugvinden en beheren, alleen deze niet direct weer kan beluisteren. De gebruiker kan de favoriete nu slechts gebruiken als een geheugensteuntje om zelf de podcast weer mee op te zoeken. Dit is dan ook 1 van de functionaliteiten die zeker nog geïmplementeerd zou worden als we meer tijd hadden gehad om de website compleet uit te bouwen. Verder mis ik naar eigen zeggen ook nog een duidelijk homepage, waar echt even goed beschreven staat wat de website de gebruiker te bieden heeft. Op dit moment moet je maar gewoon op blindt vertrouwen de tool op de website gebruiken zonder dat je een goede verwachting hebt wat er eigenlijk op je af zal komen en wat je van de site kunt verwachten. Deze UX zou ik dan persoonlijk ook nog graag willen uitbreiden. 
+
+
+
+#### Security check
+
+In website development is het beveiligen van je website ontzettend belangrijk. Doe je dit niet of in te lage mate dan loopt de website een verhoogd risico om gehackt te worden door kwaadwillende mensen die data willen stelen, je site offline willen halen of andere kwade bedoelingen hebben. Aangezien onze website gebruik maakt van een user database met daarin gevoelige informatie, zoals wachtwoorden en email adressen is het van groot belang dat deze data zo goed mogelijk beveiligd is. Een van de manier waarmee we deze informatie beschermen is door de wachtwoorden ge-hashed op te slaan, wat inhoudt dat het wachtwoord niet 1 op 1 staat opgeslagen in de database, maar is verstopt in een cryptische code, die lastig te ontcijferen is voor kwaadwillende. Hierdoor kunnen hackers die toegang krijgen tot de database nog steeds niet zomaar toegang krijgen tot de accounts van gebruikers. 
+
+Verder zetten we ook een sessie limiet in voor hoe lang de gebruiker ingelogd kan blijven per sessie, wanneer de sessie is verlopen, moet de gebruiker opnieuw inloggen om toegang te krijgen tot de website. Op deze manier beveilig je de gebruiker in het geval dat ze de site per ongeluk open laten staan op een publieke computer. Nu kan iemand die later toegang heeft tot de computer niet zomaar je account gebruiken of aanpassingen maken. 
+
+Ook zijn er een aantal beveiligingsmaatregelen die zeker nog verbeterd kunnen worden om de site echt veilig te maken. Na onze complete code gedeeld te hebben met chatGPT met de vraag waar de voornaamste risico liggen, kwamen de volgende veiligheidsmaatregelen die nog missen:
+
+
+##### CSRF Protection
+	
+Om “Cross-Site Request Forgery” te voorkomen. Een principe waar kwaadwillende sites ongezien schadelijke code in je systeem injecteren door zichtoor te doen als de gebruiker.
+
+
+##### Input validation
+	
+Dit is nodig om te voorkomen dat hackers code kunnen injecteren door het invullen van forms op de website. Zo kunnen hackers bijvoorbeeld code toevoegen aan onze input velden van de form via de devtools, en deze vervolgens submitten. Door deze input velden voor het opsturen eerst door een code “opschoner” te halen die regels toepast zoals alleen de `<p>` tag is hier toegestaan, kunnen er geen script of andere code toegevoegd worden aan de site. Dit is dan ook nog een belangrijke maatregel om toe te voegen aan onze site voordat deze live zou kunnen. 
+
+
+##### Rate Limiting ChatGPT
+
+Op dit moment is er geen rate limit naar chatGPT toe, dus kan een gebruiker eindeloos opnieuw en opnieuw requests sturen. Dit kost niet alleen geldt en energie, maar ook de snelheid van de server voor andere gebruikers. Het is dus van belang dat dit op een goede manier wordt ingebouwd. Zo kunnen we het aantal request per minuut limiteren, de snelheid waarmee je weer een nieuwe podcast kan genereren en tot slot een login vereisen om de chatGPT api te kunnen gebruiken.
 
 
 ## Samen ontwerpen
