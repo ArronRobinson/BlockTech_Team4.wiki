@@ -11,6 +11,7 @@ Na dat we wisten wat we wouden doen qua inhoud gingen we aan de vormgeving werke
 
 ##  Prototypen en uitwerken
 Ik heb gewerkt aan de UX van de survey. Het zijn namelijk best veel vragen die we overzichtelijk willen vormgeven door Progressive disclosure toe te passen. Zo hebben we bedacht om de test per onderdeel te laten zien en niet alles in 1 keer. Zo hebben we eerst de vraag om algemeen je interesses aan te geven, en daarna dieper op de interesses in te gaan. En de laatste vraag is "Welke sfeer moet de podcast hebben?". 
+
 <img width="390" alt="image" src="https://github.com/user-attachments/assets/7351ed3f-448f-4007-a6f2-566b8ba1f91f" />
 Dit is een stukje van mijn code die voor de Progressive disclosure zorgt. 
 
