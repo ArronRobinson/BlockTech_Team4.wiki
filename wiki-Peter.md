@@ -2,6 +2,8 @@
 
 ## Orienteren & Begrijpen
 
+Zelf heb ik niet ontzettend veel binnen deze competentie gewerkt. Mijn andere teamleden hebben deze taak op zich genomen.
+
 ## Verbeelden en conceptualiseren
 
 Samen met het team hebben we gebrainstormd over wat voor website we konden coderen met als voorwaarde dat dit ook enigszins haalbaar is. Na veel verschillende ideeën op een rijtje te hebben gezet zijn we op het idee gekomen om een podcast match website te bouwen. Het oorspronkelijke idee was gericht op het gebruik van een podcast API, echter waren er bij de meeste podcast API kosten aan verbonden. Hierdoor moesten we op andere oplossing komen.
@@ -110,9 +112,11 @@ Op dit moment is er geen rate limit naar chatGPT toe, dus kan een gebruiker eind
 
 ## Samen ontwerpen
 
+Dit was misschien wel het lastigste van het gehele project. Niet omdat mijn teamleden het werk niet goed deden (juist in tegendeel), maar omdat we allemaal zo veel code apart van elkaar aan het schrijven waren en soms het overzicht verloren wie waaraan werkte, ging er veel mis bij het samenvoegen van de code. Hierdoor hebben we vele uren aan bugfixing moeten doen om deze problemen op te lossen. Ik heb dan ook tijdens dit project geleerd dat het in development extreem belangrijk is om zowel een goede en flexibel development plan op te zetten, met daarin veel focus op de taakverdeling en codeer afspraken. Alleen als je dit goed doet, kun je als team snel en gemakkelijk bewegen. Dit is, naar wat ik nu heb ervaren, absoluut niet makkelijk en vraagt om veel trail en error. Als beginnend developer weet ik nog niet goed wat goede standaarden zijn en waar op te letten tijdens het maken van deze afspraken. 
 
+Verder heb ik mijn best gedaan zo goed mogelijk naar het team te communiceren waar ik zelf mee bezig, zodat niemand dubbel werk aan het doen is. Soms was het echter wel lastig om hulp te vragen aan de andere omdat je zo gefocust bent op je eigen code, dat je er al snel vanuit gaat dat de andere teamleden toch niet jouw code begrijpen. Achteraf gezien had ik best vaker om hulp kunnen vragen of gewoon mijn vraag op een algemenere manier kunnen stellen. Bijvoorbeeld, ik kom niet uit probleem X, hoe lossen jullie dit soort problemen meestal op? In plaats van vragen naar een directe oplossingen. 
 
-## Professioneel & Vakkundig Ontwerpen
+Al om al, ging de samenwerking binnen ons team erg goed en iedereen communiceerde actief naar elkaar, en altijd op een vriendelijke en respectvolle manier.
 
 
 
