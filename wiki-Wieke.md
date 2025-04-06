@@ -2,6 +2,7 @@
 
 ## Oriënteren en begrijpen
 Ik heb aan het begin van het project onderzoek gedaan naar de verschillende producteisen. We willen een website maken waar je nieuwe podcasts kan ontdekken door het invullen van je interesses. Ook willen we het verbinden met Spotify, zodat je de podcast meteen kan luisteren. 
+
 Voor de technische analyse heb ik voornamelijk gekeken naar een goede UX-design. We hebben er als team aan gewerkt en we hebben verschillende ideeën geschetst en getest voordat we het gingen bouwen. Ik heb bijvoorbeeld gekeken naar de survey, hoe we die zo gebruiksvriendelijk kunnen maken.
 
 ## Verbeelden en conceptualiseren 
@@ -14,6 +15,7 @@ Ik heb gewerkt aan de UX van de survey. Het zijn namelijk best veel vragen die w
 
  
 Dit is een stukje van mijn code die voor de Progressive disclosure zorgt. 
+
 Ook heb ik een klein stukje backend gedaan, omdat mijn doel van het vak was om de basis van backend te kunnen herkennen. Ik heb een wachtwoord verandere functie toegevoegt. Het gaat om dit stukje: 
 
 <img width="454" alt="image" src="https://github.com/user-attachments/assets/c684fbce-844f-4c7f-be1e-58f869bc3260" />
@@ -29,6 +31,7 @@ Nu heb ik een gele lijn toegevoegd zodat er een duidelijke scheiding tussen zit.
 
 ## Samen ontwerpen
 We hebben elkaar als team erg goed geholpen met elkaars vragen. We gingen samen kijken hoe we conflicten komen oplossen, en bij errors zochten we allemaal naar de oorzaak. 
+
 Het was even wenen om samen aan 1 website te coderen maar wel een leuke nieuwe ervaring. Doordat we aan 1 website werkte maar wel andere dingen deden was ik soms de structuur kwijt. Maar dit hebben we opgelost door aan het einde van de lessen een takeverdeling te maken. Zo wisten we allemaal wat moet moesten doen.
 
 
