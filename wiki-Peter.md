@@ -4,6 +4,8 @@
 
 ## Verbeelden en conceptualiseren
 
+#### Recommandaties genereren
+
 Nadat het concept voor de website was opgezet en we een “proof-of-concept” hadden, hebben we onszelf groenlicht gegeven om het daadwerkelijke prototype te gaan bouwen. Ten eerste zijn hebben we een duidelijke taakverdeling gemaakt voor wie zich meer op de frontend ging focussen en wie op de backend, vervolgens hebben we ditzelfde gedaan voor de verdeling van de pagina’s en functionaliteiten. We hebben daarmee ons best gedaan allemaal aan aparte onderdelen te werken, zodat we niet te veel dubbel werk deden en / of conflicten lieten ontstaan. 
 
 Zelf heb ik mij voornamelijk gefocust op de backend, en specifiek gezegd op de functionaliteit van het genereren van de aanbevelingen. Een korte uitleg van wat mijn backend code in het prototype doet: Wanneer een gebruiker de survey heeft afgerond, worden alle gegeven antwoorden dynamisch in een text prompt geladen, deze tekst prompt bestaat uit allerlei aanwijzing voor ChatGPT om op een specifieke manier te reageren op de prompt. De prompt is als volgt:  
@@ -43,7 +45,7 @@ function generatePodcastPrompt(userData, triedPodcasts, alreadyRecommendedPodcas
 
 De prompt is zo ontworpen dat we altijd een specifiek geformatteerde JSON respons ontvangen, die we vervolgens kunnen parsen en voor verschillende doeleinden kunnen gebruiken. Uit de ontvangen JSON kunnen we bijvoorbeeld de titel van de podcast naar spotify’s API sturen om zo de daadwerkelijk podcast op te halen en deze ook afspeelbaar te maken. Verder kunnen we de andere data uit de JSON gebruiken om de gebruiker te voorzien van waardevolle informatie. Zoals waarom deze podcast interessant voor hun is en welke tags behoren aan deze podcast. 
 
-### De carousel
+#### De carousel
 
 Vervolgens heb ik gewerkt aan het visueel maken van deze API requests. Hoe kunnen we chatGPT data en Spotify data op een leuke manier tonen aan de gebruiker. Hiervoor hebben we de result.ejs view opgezet. Op deze pagina wordt dynamisch de data opgehaald wanneer deze beschikbaar is, wanneer de survey nog niet is ingevuld wordt de gebruiker begroet met een pagina die vraagt of de gebruiker deze eerst wil invullen. 
 
