@@ -9,12 +9,10 @@ Voor de technische analyse heb ik voornamelijk gekeken naar een goede UX-design.
 Na dat we wisten wat we wouden doen qua inhoud gingen we aan de vormgeving werken. We waren begonnen met verschillende ideeën te schetsen. We hebben toen als team besloten hoe we willen dat het eruit komt te zien. Daarna konden we beginnen met het coderen. Ook heb ik aan de job storys gewerkt. Ik vind dit altijd een goede manier van erachter komen wat de gebruiker wilt van jouw website.
 
 ## Prototypen en uitwerken
-Ik heb gewerkt aan de UX van de survey. Het zijn namelijk best veel vragen die we overzichtelijk willen vormgeven door Progressive disclosure toe te passen. Zo hebben we bedacht om de test per onderdeel te laten zien en niet alles in 1 keer. Zo hebben we eerst de vraag om algemeen je interesses aan te geven, en daarna dieper op de interesses in te gaan. En de laatste vraag is "Welke sfeer moet de podcast hebben?". 
+Ik heb gewerkt aan de UX van de survey. Het zijn namelijk best veel vragen die we overzichtelijk willen vormgeven door Progressive disclosure toe te passen. Zo hebben we bedacht om de test per onderdeel te laten zien en niet alles in 1 keer. Zo hebben we eerst de vraag om algemeen je interesses aan te geven, en daarna dieper op de interesses in te gaan. En de laatste vraag is "Welke sfeer moet de podcast hebben?". Dit is een stukje van mijn code van de java script die voor de Progressive disclosure zorgt. 
 
 <img width="390" alt="image" src="https://github.com/user-attachments/assets/6e5e8a8f-e704-4324-b426-1e769209d123" />
 
- 
-Dit is een stukje van mijn code die voor de Progressive disclosure zorgt. 
 
 Ook heb ik een klein stukje backend gedaan, omdat mijn doel van het vak was om de basis van backend te kunnen herkennen. Ik heb een wachtwoord verandere functie toegevoegt. Het gaat om dit stukje: 
 
@@ -32,7 +30,7 @@ Nu heb ik een gele lijn toegevoegd zodat er een duidelijke scheiding tussen zit.
 ## Samen ontwerpen
 We hebben elkaar als team erg goed geholpen met elkaars vragen. We gingen samen kijken hoe we conflicten komen oplossen, en bij errors zochten we allemaal naar de oorzaak. 
 
-Het was even wenen om samen aan 1 website te coderen maar wel een leuke nieuwe ervaring. Doordat we aan 1 website werkte maar wel andere dingen deden was ik soms de structuur kwijt. Maar dit hebben we opgelost door aan het einde van de lessen een takeverdeling te maken. Zo wisten we allemaal wat moet moesten doen.
+Het was even wenen om samen aan 1 website te coderen maar wel een leuke nieuwe ervaring. Doordat we aan 1 website werkte maar wel andere dingen deden was ik soms wel de structuur kwijt. Maar dit hebben we opgelost door aan het einde van de lessen een takeverdeling te maken. Zo wisten we allemaal wat moet moesten doen. Dit zorgde ervoor dat wel allemaal wat deden en we elkaar makkelijk konden helpen omdat we wisten wat die genen aan het doen was. Ook zorgde dit ervoor dat we niet met meerdere mensen aan hetzelfde gingen werken en dus minder conflicten kregen. 
 
 
 
