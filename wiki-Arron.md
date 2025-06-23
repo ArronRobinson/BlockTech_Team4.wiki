@@ -4,6 +4,12 @@
 
 Aan het begin van het project heb ik me gericht op het begrijpen en inrichten van de technische workflow waarbinnen we als team gingen werken. Ik zette de GitHub-repository op, maakte branches aan voor ieder teamlid, installeerde de benodigde dependencies en richtte ook de MongoDB-database in. Daarnaast zorgde ik ervoor dat iedereen wist hoe ze met Git konden werken, zodat we als team een makkelijke start konden maken. Dit hielp om helderheid te creëren over onze werkwijze en zorgde ervoor dat iedereen met vertrouwen aan het project kon werken.
 
+Tijdens deze oriëntatiefase heb ik ook verschillende modules onderzocht om te bepalen welke het meest geschikt zouden zijn voor onze site. Voor authenticatie koos ik voor het gebruik van JWT (JSON Web Tokens) in plaats van traditionele sessies, omdat JWT beter aansluit bij moderne, schaalbare webapplicaties. JWT biedt een stateless manier van inloggen, waardoor er geen sessiegegevens op de server opgeslagen hoeven te worden. Dit maakt het systeem lichter en beter geschikt voor een frontend-backend structuur zoals wij die gebruikten. Bovendien kunnen tokens eenvoudig via headers worden meegestuurd, wat zorgt voor meer flexibiliteit bij het communiceren tussen client en server.
+
+Voor het werken met onze database koos ik voor Mongoose in plaats van de standaard MongoDB driver. Mongoose biedt het voordeel van een duidelijke datastructuur via schema’s, waardoor het eenvoudig is om validatie toe te passen en fouten te voorkomen. Ook maakt Mongoose het mogelijk om met modellen te werken, wat zorgt voor overzichtelijke en onderhoudbare code.
+
+Door actief te onderzoeken welke technologieën het beste pasten bij onze werkwijze en projectstructuur, kon ik weloverwogen keuzes maken die hebben bijgedragen aan een stabiele en goed georganiseerde omgeving.
+
 ## Conceptualiseren & verbeelden
 
 Samen hebben we nagedacht over het concept van de website en hoe we het 'matchen' hierin wilden verwerken. Uiteindelijk kwamen we op het idee om een platform te ontwikkelen waarbij gebruikers op basis van een aantal voorkeuren hun perfecte podcast kunnen vinden.
