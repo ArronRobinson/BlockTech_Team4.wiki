@@ -431,25 +431,28 @@ Vooral tijdens onze gezamenlijke werksessies op school zorgden we ervoor dat ied
 
 ## Professioneel ontwerpen
 
-Bij het professioneel ontwerpen gaat het niet alleen om creatief en technisch bezig zijn, maar ook dat je rekening houdt met communicatie, afspraken, planning en documentatie. 
+Zeker! Hier is een verbeterde en wat vloeiendere versie van jouw tekst voor onder **Professioneel Ontwerpen**:
 
-### Planning
+---
 
-Ik heb me goed gehouden aan de planning en deadlines tijdens het project. Elke week nam iedereen een eigen taak op zich en lukte het mij dan ook vaak om de opgegeven taak binnen een week uit te voeren.
+### Professioneel Ontwerpen
 
-### Communicatie & samenwerking
+Professioneel ontwerpen gaat niet alleen over creatief en technisch bezig zijn, maar ook over goede communicatie, heldere afspraken, strakke planning en duidelijke documentatie.
 
-Ik kon goed samen werken met het team gedurende het project. Onze communicatie was sterk en het was bijna ten alle tijden duidelijk waar iedereen mee bezig was. We gaven vaak feedback aan elkaar over gemaakte werk en waren niet bang om te zeggen als er iets beter kon. 
+**Planning**
+Ik heb me gedurende het project goed gehouden aan de planning en deadlines. Elke week nam iedereen een eigen taak op zich en ik slaagde er meestal in om mijn taken binnen de gestelde termijn af te ronden.
 
-### Verantwoordelijkheid nemen
+**Communicatie & Samenwerking**
+De samenwerking binnen ons team verliep erg prettig. Onze communicatie was duidelijk en transparant, waardoor het vrijwel altijd helder was wie waar mee bezig was. We gaven elkaar regelmatig opbouwende feedback en durfden open te zijn over verbeterpunten.
 
-Aan het begin van het project nam ik veel initiatief voor het opzetten van het project. Hierbij kun je denken aan het opzetten van de **Github Repo**, de **MongoDB** account en het **VScode** bestand waarin we gingen werken. 
+**Verantwoordelijkheid nemen**
+Vanaf het begin nam ik het initiatief voor het opzetten van het project, zoals het aanmaken van de GitHub-repository, het opzetten van de MongoDB-account en het voorbereiden van de VScode-omgeving. De taken die ik op me nam, voerde ik altijd zorgvuldig uit en waar nodig ondersteunde ik mijn teamleden.
 
-De taken die ik op mezelf nam, voerde ik uit en ik hielp anderen waar nodig.
+**Documentatie**
+Bij het pushen van mijn code zorgde ik ervoor dat ik duidelijke commitberichten schreef die uitleg geven over de aangebrachte wijzigingen. Een verbeterpunt voor mezelf is dat ik meer comments in mijn code had kunnen toevoegen, zodat het voor anderen makkelijker wordt om de werking van de code te begrijpen en snel relevante onderdelen terug te vinden.
 
-### Documentatie
-
-Qua documentatie heb ik bij het pushen van mijn code altijd geprobeerd een duidelijke bericht toe te voegen waarvoor de code is. 
-Als verbeterpunt had ik wel meer comments mogen plaatsten tussen mijn code, zodat het duidelijker is voor anderen waar de code overgaat en het makkelijker is om stukjes code te vinden.
+---
 
 ## Vakkundig ontwerpen
+
+Tijdens ons project hebben we onze vakkennis en technische vaardigheden toegepast om een goed functionerend en onderhoudbaar systeem te ontwikkelen. We maakten gebruik van de juiste tools en programmeerprincipes, zoals het werken met branches in GitHub en het volgen van code-standaarden. Problemen en bugs werden opgelost, wat zorgde voor stabiele en consistente code. Door duidelijke afspraken over structuur en werkwijze te maken, hebben we efficiënt en professioneel kunnen samenwerken.
