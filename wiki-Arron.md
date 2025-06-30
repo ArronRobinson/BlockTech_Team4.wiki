@@ -28,6 +28,19 @@ Binnen het team hebbben we een duidelijke rolverdeling gemaakt waarbij ik de taa
 
 <pre lang="javascript"> const uri = `mongodb+srv://${process.env.DATA_USERNAME}:${process.env.DATA_PW}@${process.env.DATA_HOST}/${process.env.DATA_NAME}?retryWrites=true&w=majority`; </pre>
 
+Hiermee creëerde ik een variabel voor alle data die nodig is voor het leggen van een connectie met de database. Uiteraard is alle gevoelige data beveiligd door middel van het gebruik van de '.env' bestand. Met een simpele functie heb ik vervolgens een connectie gelegd.
+
+<pre lang="javascript"> mongoose.connect(uri, {
+    useNewUrlParser: true,
+    useUnifiedTopology: true,
+})
+.then(() => console.log("Connected to MongoDB"))
+.catch(err => console.error("Error connecting to MongoDB:", err)); </pre>
+
+Hierin is ook te zien dat ik gebruik heb gemaakt van de 'console.log' om er zeker van te zijn of de connectie is gelukt of niet.
+
+
+
 ## Evalueren
 ## Samen ontwerpen
 ## Georganiseerd ontwerpen
