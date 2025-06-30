@@ -26,7 +26,7 @@ Tot slot bedachten we een passende naam voor het platform: MatchCast.
 
 Binnen het team hebbben we een duidelijke rolverdeling gemaakt waarbij ik de taak als back-ender kreeg. Om te beginnen ben ik gelijk aan de slag gegaan met het opzetten van de database op MongoDB en hiermee een connectie leggen via onze server.js bestand.
 
-<pre lang="markdown"> ```const uri = `mongodb+srv://${process.env.DATA_USERNAME}:${process.env.DATA_PW}@${process.env.DATA_HOST}/${process.env.DATA_NAME}?retryWrites=true&w=majority`; ``` </pre>
+<pre lang="javascript"> ```const uri = `mongodb+srv://${process.env.DATA_USERNAME}:${process.env.DATA_PW}@${process.env.DATA_HOST}/${process.env.DATA_NAME}?retryWrites=true&w=majority`; ``` </pre>
 
 ## Evalueren
 ## Samen ontwerpen
