@@ -322,6 +322,66 @@ Zonder deze stap blijft de token aanwezig in de browser, waardoor iemand in theo
 
 ---
 
+*** Favorieten toevoegen en verwijderen
+
+Een belangrijk onderdeel van onze applicatie is dat gebruikers hun favoriete podcasts kunnen beheren. Hiervoor zijn er twee routes opgezet: één om een podcast toe te voegen aan de favorietenlijst en één om een podcast te verwijderen. Beide routes zijn beveiligd met authenticateToken, zodat alleen ingelogde gebruikers toegang hebben.
+
+*** Toevoegen
+
+Deze route laat een gebruiker toe om een podcast op te slaan als favoriet:
+
+
+```javascript
+app.post("/add-favorite", authenticateToken, async (req, res) => {
+    try {
+        const { title, description, tags, spotify_url, image } = req.body;
+
+        if (!title || !spotify_url) {
+            return res.status(400).json({ success: false, message: "Invalid podcast data" });
+        }
+
+        const user = await User.findById(req.user.userId);
+        if (!user) {
+            return res.status(401).json({ success: false, message: "User not found" });
+        }
+
+        const alreadyExists = user.favoritePodcasts.some(podcast => 
+            podcast.title.toLowerCase() === title.toLowerCase()
+        );
+        
+        if (alreadyExists) {
+            return res.status(200).json({ 
+                success: true, 
+                isFavorite: true, 
+                message: "Podcast already in favorites" 
+            });
+        }
+
+        user.favoritePodcasts.push({ title, description, tags, spotify_url, image });
+        await user.save();
+
+        res.status(200).json({ 
+            success: true, 
+            isFavorite: true,
+            message: "Podcast added to favorites" 
+        });
+    } catch (error) {
+        res.status(500).json({ success: false, message: "Error adding favorite" });
+    }
+});
+```
+
+*** Uitleg
+
+* De route is beveiligd met **authenticateToken**, zodat alleen ingelogde gebruikers toegang hebben.
+
+* Input wordt gevalideerd op aanwezigheid van title en spotify_url.
+
+* Er wordt gecontroleerd of de podcast al in de favorieten staat.
+
+Als de podcast nog niet bestaat, wordt deze toegevoegd aan het **favoritePodcasts**-veld in de database.
+
+
 
 ## Evalueren
 ## Samen ontwerpen
