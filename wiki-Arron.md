@@ -109,7 +109,7 @@ await newUser.save();
 ```
 ---
 
-Nadat de registratie succesvol was opgezet, ben ik verder gegaan met het bouwen van de **loginfunctionaliteit**. Hierbij heb ik ervoor gezorgd dat gebruikers op een veilige manier kunnen inloggen, hun sessie behouden via een **JWT-token**, én dat de login wordt beschermd tegen brute-force aanvallen met een **login limiter**.
+Nadat de registratie succesvol was opgezet, ben ik verder gegaan met het bouwen van de **loginfunctionaliteit**. Hierbij heb ik ervoor gezorgd dat gebruikers op een veilige manier kunnen inloggen, hun sessie behouden via een **JWT-token**, en dat de login wordt beschermd tegen brute-force aanvallen met een **login limiter**.
 
 De loginroute ziet er als volgt uit:
 
