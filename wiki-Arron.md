@@ -318,7 +318,6 @@ app.post("/logout", (req, res) => {
 * De `token`-cookie wordt hierbij **leeg gemaakt** en de levensduur wordt op 0 gezet, waardoor de browser de token direct verwijdert.
 * Na het uitloggen wordt de gebruiker automatisch doorgestuurd naar de loginpagina.
 
-**Waarom is dit belangrijk?**
 Zonder deze stap blijft de token aanwezig in de browser, waardoor iemand in theorie opnieuw toegang kan krijgen zolang de token geldig is. Door de cookie bewust te verwijderen, wordt de sessie beëindigd en zijn beveiligde routes niet meer toegankelijk zonder opnieuw in te loggen.
 
 --- 
