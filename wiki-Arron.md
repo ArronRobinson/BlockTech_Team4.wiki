@@ -434,15 +434,19 @@ Vooral tijdens onze gezamenlijke werksessies op school zorgden we ervoor dat ied
 Professioneel ontwerpen gaat niet alleen over creatief en technisch bezig zijn, maar ook over goede communicatie, heldere afspraken, strakke planning en duidelijke documentatie.
 
 **Planning**
+
 Ik heb me gedurende het project goed gehouden aan de planning en deadlines. Elke week nam iedereen een eigen taak op zich en ik slaagde er meestal in om mijn taken binnen de gestelde termijn af te ronden.
 
 **Communicatie & Samenwerking**
+
 De samenwerking binnen ons team verliep erg prettig. Onze communicatie was duidelijk en transparant, waardoor het vrijwel altijd helder was wie waar mee bezig was. We gaven elkaar regelmatig opbouwende feedback en durfden open te zijn over verbeterpunten.
 
 **Verantwoordelijkheid nemen**
+
 Vanaf het begin nam ik het initiatief voor het opzetten van het project, zoals het aanmaken van de GitHub-repository, het opzetten van de MongoDB-account en het voorbereiden van de VScode-omgeving. De taken die ik op me nam, voerde ik altijd zorgvuldig uit en waar nodig ondersteunde ik mijn teamleden.
 
 **Documentatie**
+
 Bij het pushen van mijn code zorgde ik ervoor dat ik duidelijke commitberichten schreef die uitleg geven over de aangebrachte wijzigingen. Een verbeterpunt voor mezelf is dat ik meer comments in mijn code had kunnen toevoegen, zodat het voor anderen makkelijker wordt om de werking van de code te begrijpen en snel relevante onderdelen terug te vinden.
 
 ---
