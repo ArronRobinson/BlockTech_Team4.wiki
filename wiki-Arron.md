@@ -108,6 +108,130 @@ const newUser = new User({ username, email, password: hashedPassword });
 await newUser.save();
 ```
 
+Om te checken of het allemaal echt heeft gewerkt moest er natuurlijk ook een log in functie komen.
+
+Natuurlijk Arron! Hieronder vind je een nette en duidelijke uitleg die past bij je eerdere tekst over de registratiefunctie. Ik leg uit wat je loginfunctie doet, hoe de JWT-token werkt en wat het doel is van de login limiter. Je kunt deze tekst zo gebruiken in een verslag of documentatie.
+
+---
+
+### ✅ Inlogfunctie, JWT-token en beveiliging met login limiter
+
+Nadat de registratie succesvol was opgezet, ben ik verder gegaan met het bouwen van de **loginfunctionaliteit**. Hierbij heb ik ervoor gezorgd dat gebruikers op een veilige manier kunnen inloggen, hun sessie behouden via een **JWT-token**, én dat de login wordt beschermd tegen brute-force aanvallen met een **login limiter**.
+
+De loginroute ziet er als volgt uit:
+
+```javascript
+app.post("/login", loginLimiter, async (req, res) => {
+    const { username, password } = req.body;
+
+    try {
+        const user = await User.findOne({ username });
+        if (!user) return res.status(400).json({ message: "User not found" });
+
+        const isMatch = await bcrypt.compare(password, user.password);
+        if (!isMatch) return res.status(400).json({ message: "Invalid credentials" });
+
+        const token = jwt.sign(
+            { userId: user._id, username: user.username },
+            SECRET_KEY,
+            { expiresIn: "7d" }
+        );
+
+        res.cookie("token", token, {
+            httpOnly: true,
+            secure: process.env.NODE_ENV === "production",
+            maxAge: 120 * 60 * 1000,
+            sameSite: "strict"
+        });
+
+        res.redirect("/survey");
+    } catch (error) {
+        res.status(500).json({ message: "Error logging in", error: error.message });
+    }
+});
+```
+
+---
+
+### Wat gebeurt er precies?
+
+1. **Gegevens ophalen:**
+   De `username` en `password` worden uit de `req.body` gehaald, oftewel uit het formulier dat de gebruiker invult.
+
+2. **Gebruiker zoeken:**
+   Er wordt gecontroleerd of er een gebruiker bestaat met de opgegeven gebruikersnaam:
+
+   ```javascript
+   const user = await User.findOne({ username });
+   ```
+
+   Als de gebruiker niet bestaat, krijgt de gebruiker een foutmelding: `"User not found"`.
+
+3. **Wachtwoord controleren:**
+   Vervolgens wordt het ingevoerde wachtwoord vergeleken met het gehashte wachtwoord in de database:
+
+   ```javascript
+   const isMatch = await bcrypt.compare(password, user.password);
+   ```
+
+   Als het wachtwoord niet klopt, wordt een foutmelding teruggestuurd: `"Invalid credentials"`.
+
+---
+
+### Wat doet de JWT-token?
+
+Als de inloggegevens juist zijn, wordt er een **JWT-token** (JSON Web Token) gegenereerd:
+
+```javascript
+const token = jwt.sign(
+    { userId: user._id, username: user.username },
+    SECRET_KEY,
+    { expiresIn: "7d" }
+);
+```
+
+* Deze token bevat versleutelde gegevens over de gebruiker (zoals ID en gebruikersnaam).
+* De token wordt beveiligd met een geheime sleutel (`SECRET_KEY`) en is 7 dagen geldig.
+* De token wordt vervolgens opgeslagen als een cookie in de browser:
+
+  ```javascript
+  res.cookie("token", token, {
+      httpOnly: true,
+      secure: process.env.NODE_ENV === "production",
+      maxAge: 120 * 60 * 1000,
+      sameSite: "strict"
+  });
+  ```
+
+**Waarom JWT gebruiken?**
+Met een JWT-token hoeft de gebruiker niet bij elke actie opnieuw in te loggen. De server kan aan de hand van de token verifiëren wie de gebruiker is. Omdat de token in een `httpOnly`-cookie zit, is deze niet toegankelijk via JavaScript en dus beter beschermd tegen XSS-aanvallen.
+
+---
+
+### Login limiter (rate limiting)
+
+Om brute-force aanvallen tegen te gaan (waarbij een kwaadwillende meerdere keren achter elkaar probeert in te loggen), heb ik een **login limiter** toegevoegd:
+
+```javascript
+const loginLimiter = rateLimit({
+    windowMs: 15 * 60 * 1000, // 15 minuten
+    max: 5, // maximaal 5 pogingen
+    message: "Too many login attempts"
+});
+```
+
+* Gebruikers mogen maximaal **5 keer proberen in te loggen binnen 15 minuten**.
+* Als deze limiet wordt overschreden, krijgen ze de foutmelding: *"Too many login attempts"* en worden verdere verzoeken tijdelijk geblokkeerd.
+* Dit helpt voorkomen dat bots of hackers eindeloos combinaties van gebruikersnamen en wachtwoorden uitproberen.
+
+Met deze loginfunctionaliteit heb ik gezorgd voor:
+
+* Veilige gebruikersauthenticatie via `bcrypt` en `JWT`.
+* Session management via cookies.
+* Extra beveiliging tegen misbruik via `rateLimit`.
+
+Deze onderdelen vormen samen een solide basis voor een veilige backend waar gebruikersgegevens goed worden beschermd.
+
 
 
  
