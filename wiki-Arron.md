@@ -430,4 +430,26 @@ Vooral tijdens onze gezamenlijke werksessies op school zorgden we ervoor dat ied
 ---
 
 ## Professioneel ontwerpen
+
+Bij het professioneel ontwerpen gaat het niet alleen om creatief en technisch bezig zijn, maar ook dat je rekening houdt met communicatie, afspraken, planning en documentatie. 
+
+### Planning
+
+Ik heb me goed gehouden aan de planning en deadlines tijdens het project. Elke week nam iedereen een eigen taak op zich en lukte het mij dan ook vaak om de opgegeven taak binnen een week uit te voeren.
+
+### Communicatie & samenwerking
+
+Ik kon goed samen werken met het team gedurende het project. Onze communicatie was sterk en het was bijna ten alle tijden duidelijk waar iedereen mee bezig was. We gaven vaak feedback aan elkaar over gemaakte werk en waren niet bang om te zeggen als er iets beter kon. 
+
+### Verantwoordelijkheid nemen
+
+Aan het begin van het project nam ik veel initiatief voor het opzetten van het project. Hierbij kun je denken aan het opzetten van de **Github Repo**, de **MongoDB** account en het **VScode** bestand waarin we gingen werken. 
+
+De taken die ik op mezelf nam, voerde ik uit en ik hielp anderen waar nodig.
+
+### Documentatie
+
+Qua documentatie heb ik bij het pushen van mijn code altijd geprobeerd een duidelijke bericht toe te voegen waarvoor de code is. 
+Als verbeterpunt had ik wel meer comments mogen plaatsten tussen mijn code, zodat het duidelijker is voor anderen waar de code overgaat en het makkelijker is om stukjes code te vinden.
+
 ## Vakkundig ontwerpen
