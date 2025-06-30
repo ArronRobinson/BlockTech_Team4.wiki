@@ -231,10 +231,97 @@ Met deze loginfunctionaliteit heb ik gezorgd voor:
 
 Deze onderdelen vormen samen een solide basis voor een veilige backend waar gebruikersgegevens goed worden beschermd.
 
+---
 
+### Routebeveiliging en uitloggen
 
- 
+Nadat een gebruiker succesvol is ingelogd en een **JWT-token** heeft ontvangen, is het belangrijk dat deze token ook gebruikt wordt om bepaalde routes te **beveiligen**. Denk bijvoorbeeld aan een dashboard, profielpagina of instellingen: deze moeten niet toegankelijk zijn voor gebruikers die niet ingelogd zijn. Om dit te regelen heb ik een functie genaamd `authenticateToken` geschreven.
 
+```javascript
+function authenticateToken(req, res, next) {
+    const token = req.cookies.token;
+    if (!token) return res.status(401).json({ message: "Access Denied" });
+
+    jwt.verify(token, SECRET_KEY, (err, user) => {
+        if (err) return res.status(401).json({ message: "Invalid Token" });
+        req.user = user;
+        next();
+    });
+}
+```
+
+---
+
+### Wat doet deze functie?
+
+1. **Token ophalen:**
+   De token wordt uit de cookies van de request gehaald:
+
+   ```javascript
+   const token = req.cookies.token;
+   ```
+
+   Als er geen token is, betekent dat dat de gebruiker niet is ingelogd, en wordt de toegang geweigerd met de foutmelding `"Access Denied"`.
+
+2. **Token verifiëren:**
+   Als er wel een token aanwezig is, wordt deze geverifieerd met de geheime sleutel:
+
+   ```javascript
+   jwt.verify(token, SECRET_KEY, (err, user) => {
+       if (err) return res.status(401).json({ message: "Invalid Token" });
+   });
+   ```
+
+   Bij een geldige token worden de gegevens toegevoegd aan `req.user`, zodat deze beschikbaar is in de rest van de route.
+
+3. **Doorgaan naar de volgende stap:**
+   Als alles klopt, wordt de functie `next()` aangeroepen en krijgt de gebruiker toegang tot de beschermde route.
+
+---
+
+### Waarom is dit belangrijk?
+
+De `authenticateToken`-functie zorgt ervoor dat **alleen ingelogde gebruikers toegang hebben tot bepaalde routes**. Dit is essentieel voor:
+
+* Het beschermen van gevoelige gebruikersdata (zoals profielinstellingen of accountinformatie).
+* Het voorkomen dat niet-ingelogde gebruikers acties kunnen uitvoeren zoals content posten, stemmen of iets bestellen.
+
+Door deze middleware toe te passen op routes, kun je eenvoudig controleren of iemand wel bevoegd is om die route te bezoeken:
+
+```javascript
+app
+    .get('/', onindex)
+    .get('/signup', onsignup)
+    .get('/login', onlogin)
+    .get('/favorite', authenticateToken, onfavorite)
+    .get('/survey', authenticateToken, onsurvey)
+    .get('/recommend', authenticateToken, surveyCompletedCheck, onresult)
+    .get('/account', authenticateToken, onaccount)
+    .get('/wachtwoordveranderen', authenticateToken, onwwveranderen)
+```
+
+Hier is te zien dat bij het bezoeken van bepaalde routes, de 'authenticateToken' functie word geroepen. Als iemand niet is ingelogd (en dus geen geldige token heeft), krijgt die persoon automatisch geen toegang.
+
+---
+
+### Uitloggen
+
+Uiteraard is het ook belangrijk dat een gebruiker **veilig kan uitloggen**. Hiervoor heb ik de volgende eenvoudige `logout`-route gemaakt:
+
+```javascript
+app.post("/logout", (req, res) => {
+    res.cookie("token", "", { maxAge: 0 });
+    res.redirect("/login");
+});
+```
+
+* De `token`-cookie wordt hierbij **leeg gemaakt** en de levensduur wordt op 0 gezet, waardoor de browser de token direct verwijdert.
+* Na het uitloggen wordt de gebruiker automatisch doorgestuurd naar de loginpagina.
+
+**Waarom is dit belangrijk?**
+Zonder deze stap blijft de token aanwezig in de browser, waardoor iemand in theorie opnieuw toegang kan krijgen zolang de token geldig is. Door de cookie bewust te verwijderen, wordt de sessie beëindigd en zijn beveiligde routes niet meer toegankelijk zonder opnieuw in te loggen.
+
+--- 
 
 
 
