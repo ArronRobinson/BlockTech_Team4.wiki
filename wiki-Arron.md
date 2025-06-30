@@ -322,11 +322,11 @@ Zonder deze stap blijft de token aanwezig in de browser, waardoor iemand in theo
 
 ---
 
-*** Favorieten toevoegen en verwijderen
+### Favorieten toevoegen en verwijderen
 
 Een belangrijk onderdeel van onze applicatie is dat gebruikers hun favoriete podcasts kunnen beheren. Hiervoor zijn er twee routes opgezet: één om een podcast toe te voegen aan de favorietenlijst en één om een podcast te verwijderen. Beide routes zijn beveiligd met authenticateToken, zodat alleen ingelogde gebruikers toegang hebben.
 
-*** Toevoegen
+### Toevoegen
 
 Deze route laat een gebruiker toe om een podcast op te slaan als favoriet:
 
@@ -371,7 +371,7 @@ app.post("/add-favorite", authenticateToken, async (req, res) => {
 });
 ```
 
-*** Uitleg
+### Uitleg
 
 * De route is beveiligd met **authenticateToken**, zodat alleen ingelogde gebruikers toegang hebben.
 
@@ -381,6 +381,31 @@ app.post("/add-favorite", authenticateToken, async (req, res) => {
 
 Als de podcast nog niet bestaat, wordt deze toegevoegd aan het **favoritePodcasts**-veld in de database.
 
+### Verwijderen
+
+Deze route verwijdert een podcast uit de favorietenlijst:
+
+```javascript
+app.post("/remove-favorite", authenticateToken, async (req, res) => {
+    try {
+        const { podcastTitle } = req.body;
+        
+        await User.findByIdAndUpdate(req.user.userId, {
+            $pull: { favoritePodcasts: { title: podcastTitle } }
+        });
+        
+        res.status(200).json({ success: true });
+    } catch (error) {
+        res.status(500).json({ success: false, message: "Error removing favorite" });
+    }
+});
+```
+
+### Uitleg
+
+* Ook hier wordt **authenticateToken gebruikt** om alleen ingelogde gebruikers toegang te geven.
+
+* Met **$pull** van MongoDB wordt de podcast uit het array **favoritePodcasts** gehaald op basis van de titel.
 
 
 ## Evalueren
