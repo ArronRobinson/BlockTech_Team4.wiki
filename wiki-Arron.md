@@ -443,7 +443,6 @@ De samenwerking binnen ons team verliep erg prettig. Onze communicatie was duide
 Vanaf het begin nam ik het initiatief voor het opzetten van het project, zoals het aanmaken van de GitHub-repository, het opzetten van de MongoDB-account en het voorbereiden van de VScode-omgeving. De taken die ik op me nam, voerde ik altijd zorgvuldig uit en waar nodig ondersteunde ik mijn teamleden.
 
 **Documentatie**
-
 Bij het pushen van mijn code zorgde ik ervoor dat ik duidelijke commitberichten schreef die uitleg geven over de aangebrachte wijzigingen. Een verbeterpunt voor mezelf is dat ik meer comments in mijn code had kunnen toevoegen, zodat het voor anderen makkelijker wordt om de werking van de code te begrijpen en snel relevante onderdelen terug te vinden.
 
 ---
