@@ -203,7 +203,7 @@ Met een JWT-token hoeft de gebruiker niet bij elke actie opnieuw in te loggen. D
 
 ### Login limiter (rate limiting)
 
-Om brute-force aanvallen tegen te gaan (waarbij een kwaadwillende meerdere keren achter elkaar probeert in te loggen), heb ik een **login limiter** toegevoegd:
+Om brute-force aanvallen tegen te gaan (waarbij een persoon meerdere keren achter elkaar probeert in te loggen), heb ik een **login limiter** toegevoegd:
 
 ```javascript
 const loginLimiter = rateLimit({
