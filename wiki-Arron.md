@@ -373,13 +373,13 @@ app.post("/add-favorite", authenticateToken, async (req, res) => {
 
 ### Uitleg
 
-* De route is beveiligd met **authenticateToken**, zodat alleen ingelogde gebruikers toegang hebben.
+* De route is beveiligd met `authenticateToken`, zodat alleen ingelogde gebruikers toegang hebben.
 
 * Input wordt gevalideerd op aanwezigheid van title en spotify_url.
 
 * Er wordt gecontroleerd of de podcast al in de favorieten staat.
 
-Als de podcast nog niet bestaat, wordt deze toegevoegd aan het **favoritePodcasts**-veld in de database.
+Als de podcast nog niet bestaat, wordt deze toegevoegd aan het `favoritePodcasts`-veld in de database.
 
 ### Verwijderen
 
@@ -403,9 +403,9 @@ app.post("/remove-favorite", authenticateToken, async (req, res) => {
 
 ### Uitleg
 
-* Ook hier wordt **authenticateToken gebruikt** om alleen ingelogde gebruikers toegang te geven.
+* Ook hier wordt `authenticateToken` gebruikt om alleen ingelogde gebruikers toegang te geven.
 
-* Met **$pull** van MongoDB wordt de podcast uit het array **favoritePodcasts** gehaald op basis van de titel.
+* Met `$pull` van MongoDB wordt de podcast uit het array `favoritePodcasts` gehaald op basis van de titel.
 
 
 ## Evalueren
