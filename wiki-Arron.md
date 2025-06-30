@@ -24,6 +24,8 @@ Tot slot bedachten we een passende naam voor het platform: MatchCast.
 
 ## Prototypen
 
+### Database connectie
+
 Binnen het team hebben we een duidelijke rolverdeling gemaakt, waarbij ik de taak als back-ender op mij nam. Ik ben direct aan de slag gegaan met het opzetten van de database in **MongoDB** en het leggen van een connectie via het `server.js`-bestand.
 
 ```javascript
@@ -44,6 +46,8 @@ mongoose.connect(uri, {
 Hierin gebruik ik `console.log()` om te controleren of de connectie is geslaagd of niet.
 
 ---
+
+### Registratie
 
 Nu wilden we de database natuurlijk vullen met data. De volgende stap was het bouwen van een registratiefunctie. Hiervoor heb ik in `server.js` eerst een schema aangemaakt met behulp van de **Mongoose**-module:
 
@@ -109,6 +113,8 @@ await newUser.save();
 ```
 ---
 
+### Log in
+
 Nadat de registratie succesvol was opgezet, ben ik verder gegaan met het bouwen van de **loginfunctionaliteit**. Hierbij heb ik ervoor gezorgd dat gebruikers op een veilige manier kunnen inloggen, hun sessie behouden via een **JWT-token**, en dat de login wordt beschermd tegen brute-force aanvallen met een **login limiter**.
 
 De loginroute ziet er als volgt uit:
@@ -146,7 +152,7 @@ app.post("/login", loginLimiter, async (req, res) => {
 
 ---
 
-### Wat gebeurt er precies?
+### Wat gebeurt er?
 
 1. **Gegevens ophalen:**
    De `username` en `password` worden uit de `req.body` gehaald, oftewel uit het formulier dat de gebruiker invult.
@@ -171,7 +177,7 @@ app.post("/login", loginLimiter, async (req, res) => {
 
 ---
 
-### Wat doet de JWT-token?
+### JWT-token
 
 Als de inloggegevens juist zijn, wordt er een **JWT-token** (JSON Web Token) gegenereerd:
 
