@@ -420,5 +420,14 @@ Daarnaast kozen we er bewust voor om vaak fysiek op school samen te werken. Hier
 ---
 
 ## Georganiseerd ontwerpen
+
+Tijdens het project werkten we vanuit een duidelijke **structuur** en **taakverdeling**. Al in een vroeg stadium stelden we gezamenlijke afspraken en regels op voor het schrijven van code. Dit hielp ons om consistent te blijven en goed samen te werken aan de code.
+
+Iedereen werkte vanuit een eigen branch en gebruikte de GitHub Desktop app om veranderingen overzichtelijk te kunnen pushen en pullen. We hielden de main branch schoon en stabiel, en bij het **mergen** zorgden we ervoor dat conflicten meteen gezamenlijk werden opgelost.
+
+Vooral tijdens onze gezamenlijke werksessies op school zorgden we ervoor dat iedereen up-to-date was met de main branch en dat we goed op de hoogte waren van elkaars voortgang. Aan het eind van zo'n werkdag bespraken we altijd wie zich waarmee zou bezighouden in de komende week. Dit zorgde voor een fijne workflow die gedurende het hele project goed werkte.
+
+---
+
 ## Professioneel ontwerpen
 ## Vakkundig ontwerpen
