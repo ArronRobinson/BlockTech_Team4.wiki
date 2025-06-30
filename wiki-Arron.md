@@ -407,9 +407,18 @@ app.post("/remove-favorite", authenticateToken, async (req, res) => {
 
 * Met `$pull` van MongoDB wordt de podcast uit het array `favoritePodcasts` gehaald op basis van de titel.
 
+---
+
 
 ## Evalueren
 ## Samen ontwerpen
+
+Bij het ontwikkelen van **MatchCast** stond samenwerking voorop. We werkten gestructureerd met een duidelijke taakverdeling en afgesproken regels, zodat iedereen wist waar hij/zij aan toe was. Ieder teamlid had zijn eigen branch in GitHub, wat hielp om overzicht te houden en conflicten in de code te voorkomen. Via de **GitHub Desktop** app konden we efficiënt onze veranderingen pushen en pullen, wat het samenwerken op afstand makkelijk maaakte.
+
+Daarnaast kozen we er bewust voor om vaak fysiek op school samen te werken. Hierdoor konden we elkaar direct helpen bij technische uitdagingen en snel feedback geven op elkaars werk. Deze manier van werken zorgde voor een prettige werksfeer en dat we veel van en met elkaar leerde.
+
+---
+
 ## Georganiseerd ontwerpen
 ## Professioneel ontwerpen
 ## Vakkundig ontwerpen
