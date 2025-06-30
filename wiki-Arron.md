@@ -108,14 +108,6 @@ const newUser = new User({ username, email, password: hashedPassword });
 await newUser.save();
 ```
 
-Om te checken of het allemaal echt heeft gewerkt moest er natuurlijk ook een log in functie komen.
-
-Natuurlijk Arron! Hieronder vind je een nette en duidelijke uitleg die past bij je eerdere tekst over de registratiefunctie. Ik leg uit wat je loginfunctie doet, hoe de JWT-token werkt en wat het doel is van de login limiter. Je kunt deze tekst zo gebruiken in een verslag of documentatie.
-
----
-
-### ✅ Inlogfunctie, JWT-token en beveiliging met login limiter
-
 Nadat de registratie succesvol was opgezet, ben ik verder gegaan met het bouwen van de **loginfunctionaliteit**. Hierbij heb ik ervoor gezorgd dat gebruikers op een veilige manier kunnen inloggen, hun sessie behouden via een **JWT-token**, én dat de login wordt beschermd tegen brute-force aanvallen met een **login limiter**.
 
 De loginroute ziet er als volgt uit:
