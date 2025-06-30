@@ -429,7 +429,7 @@ Vooral tijdens onze gezamenlijke werksessies op school zorgden we ervoor dat ied
 
 ---
 
-### Professioneel Ontwerpen
+## Professioneel Ontwerpen
 
 Professioneel ontwerpen gaat niet alleen over creatief en technisch bezig zijn, maar ook over goede communicatie, heldere afspraken, strakke planning en duidelijke documentatie.
 
