@@ -24,24 +24,31 @@ Tot slot bedachten we een passende naam voor het platform: MatchCast.
 
 ## Prototypen
 
-Binnen het team hebbben we een duidelijke rolverdeling gemaakt waarbij ik de taak als back-ender kreeg. Om te beginnen ben ik gelijk aan de slag gegaan met het opzetten van de database op MongoDB en hiermee een connectie leggen via onze server.js bestand.
+Binnen het team hebben we een duidelijke rolverdeling gemaakt, waarbij ik de taak als back-ender op mij nam. Ik ben direct aan de slag gegaan met het opzetten van de database in **MongoDB** en het leggen van een connectie via het `server.js`-bestand.
 
-<pre lang="javascript"> const uri = `mongodb+srv://${process.env.DATA_USERNAME}:${process.env.DATA_PW}@${process.env.DATA_HOST}/${process.env.DATA_NAME}?retryWrites=true&w=majority`; </pre>
+```javascript
+const uri = `mongodb+srv://${process.env.DATA_USERNAME}:${process.env.DATA_PW}@${process.env.DATA_HOST}/${process.env.DATA_NAME}?retryWrites=true&w=majority`;
+```
 
-Hiermee creëerde ik een variabel voor alle data die nodig is voor het leggen van een connectie met de database. Uiteraard is alle gevoelige data beveiligd door middel van het gebruik van de '.env' bestand. Met een simpele functie heb ik vervolgens een connectie gelegd.
+Met bovenstaande regel creëerde ik een variabele (`uri`) die alle gegevens bevat om verbinding te maken met de database. Uiteraard is alle gevoelige data beveiligd met behulp van het `.env`-bestand. Met een eenvoudige functie heb ik vervolgens de connectie gelegd:
 
-<pre lang="javascript"> mongoose.connect(uri, {
+```javascript
+mongoose.connect(uri, {
     useNewUrlParser: true,
     useUnifiedTopology: true,
 })
 .then(() => console.log("Connected to MongoDB"))
-.catch(err => console.error("Error connecting to MongoDB:", err)); </pre>
+.catch(err => console.error("Error connecting to MongoDB:", err));
+```
 
-Hierin is ook te zien dat ik gebruik heb gemaakt van de 'console.log' om er zeker van te zijn of de connectie is gelukt of niet.
+Hierin gebruik ik `console.log()` om te controleren of de connectie is geslaagd of niet.
 
-Nu willen we natuurlijk de database vullen met... data. Om dit te doen was de volgende stap duidelijk: een registratie functie maken. Hiervoor heb ik eerst in de server.js een schema aangemaakt door gebruik te maken van de module "Mongoose".
+---
 
-<pre lang="javascript"> const userSchema = new mongoose.Schema({
+Nu wilden we de database natuurlijk vullen met data. De volgende stap was het bouwen van een registratiefunctie. Hiervoor heb ik in `server.js` eerst een schema aangemaakt met behulp van de **Mongoose**-module:
+
+```javascript
+const userSchema = new mongoose.Schema({
     username: String,
     email: String,
     password: String,
@@ -52,11 +59,15 @@ Nu willen we natuurlijk de database vullen met... data. Om dit te doen was de vo
         spotify_url: String,
         image: String
     }],
-}); </pre>
+});
+```
 
-Zo'n schema slaat de aangegeven data van de gebruiker op en kan dit vervolgens doorsturen naar MongoDb wanneer een gebruiker zich aanmeldt. Voor het daadwerkelijk registreren van een gebruiker heb ik de volgende functie geschreven:
+Zo'n schema beschrijft welke gegevens van de gebruiker worden opgeslagen en hoe ze gestructureerd zijn in MongoDB.
 
-<pre lang="javascript"> app.post("/signup", async (req, res) => {
+Voor het daadwerkelijk registreren van een gebruiker heb ik de volgende functie geschreven:
+
+```javascript
+app.post("/signup", async (req, res) => {
     const { username, email, password } = req.body;
 
     try {
@@ -74,17 +85,32 @@ Zo'n schema slaat de aangegeven data van de gebruiker op en kan dit vervolgens d
     } catch (error) {
         res.status(500).json({ message: "Error signing up" });
     }
-}); </pre>
+});
+```
 
-Tijdens het uitvoeren van deze functie worden er verschillenden dingen gedaan. Er wordt specifieke data opgeslagen zoals de 'username', 'email' en 'password'. Vervolgens moet er natuurlijk gekeken worden in de database of deze gebruiker al bestaat of niet en dit wordt heel simpel gedaan door te zoeken of dezelfde email al te vinden is in de database. Als dit het geval is dan krijgt de gebruiker een bericht te zien 'User already exists'.
+Tijdens het uitvoeren van deze functie gebeuren er meerdere dingen:
 
-Ook heb ik nog een beveiliging toegevoegd aan de registratie waarbij het wachtwoord van de gebruiker extra beveiligd wordt. Dit heb ik gedaan door gebruik te maken van de module 'bcrypt'. Deze zorgt er eigenlijk voor dat het wachtwoord van een gebruiker, door middel van een 'hash', extra tekens erbij krijgt waardoor die onleesbaar is wanneer die wordt opgeslagen in database. 
+* De ingevoerde gegevens (`username`, `email`, `password`) worden uit de request body gehaald.
+* Er wordt gecontroleerd of er al een gebruiker bestaat met hetzelfde e-mailadres.
+* Als dit zo is, krijgt de gebruiker het bericht: *"User already exists."*
+* Vervolgens wordt het wachtwoord beveiligd met **bcrypt**, dat het wachtwoord versleutelt via een zogeheten hash.
 
-```const hashedPassword = await bcrypt.hash(password, 10);```
+```javascript
+const hashedPassword = await bcrypt.hash(password, 10);
+```
 
-Dit is bijvoorbeeld handig voor in het geval dat een database wordt gehacked en gevoelige informatie van gebruikers wordt blootgelegd. Door de hash kunnen de hackers alsnog wachtwoorden van gebruikers niet achterhalen.
+Deze hashing zorgt ervoor dat het wachtwoord onleesbaar is wanneer het wordt opgeslagen in de database. Dit is belangrijk voor de beveiliging, bijvoorbeeld in het geval dat een database gehackt wordt — de echte wachtwoorden zijn dan niet zichtbaar.
 
-Wanneer dit allemaal gelukt is wordt de informatie van de gebruiker opgeslagen in een variabel 'newUser' en wordt deze opgeslagen in de database 
+Als alles goed gaat, wordt de informatie opgeslagen in een `newUser`-object en wordt deze vervolgens opgeslagen in de database:
+
+```javascript
+const newUser = new User({ username, email, password: hashedPassword });
+await newUser.save();
+```
+
+
+
+ 
 
 
 
