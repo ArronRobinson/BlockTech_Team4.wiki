@@ -410,9 +410,7 @@ app.post("/remove-favorite", authenticateToken, async (req, res) => {
 ---
 
 
-## Evalueren
 
-Zeker! Hier is een verbeterde versie van het kopje **Evalueren**, met jouw input over het implementeren van gebruikersbelangen en jouw werk aan de beveiliging:
 
 ---
 
