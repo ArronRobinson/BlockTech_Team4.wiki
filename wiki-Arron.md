@@ -411,6 +411,25 @@ app.post("/remove-favorite", authenticateToken, async (req, res) => {
 
 
 ## Evalueren
+
+Zeker! Hier is een verbeterde versie van het kopje **Evalueren**, met jouw input over het implementeren van gebruikersbelangen en jouw werk aan de beveiliging:
+
+---
+
+### Evalueren
+
+Aan het einde van het project kijk ik positief terug op het proces en onze samenwerking als team. We hebben een functionerend en gebruiksvriendelijk eindproduct opgeleverd waarin de belangen van de gebruiker goed zijn meegenomen. Denk hierbij aan een toegankelijke interface, duidelijke feedback op interacties en functies die echt aansluiten op de behoeften van de doelgroep.
+
+Wat goed ging, was dat we duidelijke afspraken maakten en elkaar actief hielpen bij problemen. Ook de communicatie verliep soepel, we wisten vrijwel altijd waar iedereen mee bezig was, en we gaven regelmatig feedback op elkaars werk.
+
+Ik heb me tijdens het project vooral gericht op het backendgedeelte van de site. Daarbij heb ik me veel beziggehouden met de beveiliging van de applicatie. Denk aan het implementeren van authenticatie met JWT, het beveiligen van routes, het voorkomen van brute force attacks via rate limiting, en het veilig opslaan van wachtwoorden met bcrypt. Hierdoor is de site niet alleen gebruiksvriendelijk, maar ook veilig in gebruik. Iets wat we wel over het hoofd hebben gezien, was het implementeren van een rate limit op de chatgpt API. Een gebruiker zou nu in principe oneindig requests kunnen sturen om een podcast te vinden,
+
+Een punt van verbetering is dat we aan het begin van het project iets meer tijd hadden kunnen nemen om de exacte functionaliteiten en technische keuzes goed vast te leggen, zodat we daar later minder op hoefden terug te komen. Ook had ik zelf iets meer commentaar kunnen toevoegen in mijn code, zodat het voor anderen nog duidelijker zou zijn wat bepaalde onderdelen doen.
+
+Ik heb veel geleerd over samenwerken binnen een technisch project, het belang van beveiliging in webapplicaties, en het goed communiceren van technische keuzes binnen een team.
+
+---
+
 ## Samen ontwerpen
 
 Bij het ontwikkelen van **MatchCast** stond samenwerking voorop. We werkten gestructureerd met een duidelijke taakverdeling en afgesproken regels, zodat iedereen wist waar hij/zij aan toe was. Ieder teamlid had zijn eigen branch in GitHub, wat hielp om overzicht te houden en conflicten in de code te voorkomen. Via de **GitHub Desktop** app konden we efficiënt onze veranderingen pushen en pullen, wat het samenwerken op afstand makkelijk maaakte.
